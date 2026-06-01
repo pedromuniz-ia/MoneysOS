@@ -14,6 +14,14 @@ Thumbs.db
 .claude/file-history/
 .claude/backups/
 
+# Agents (sessões locais, não devem ir pro repo)
+.agents/projects/
+.agents/sessions/
+.agents/shell-snapshots/
+.agents/telemetry/
+.agents/file-history/
+.agents/backups/
+
 # Dependências
 node_modules/
 
