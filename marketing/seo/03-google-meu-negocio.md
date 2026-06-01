@@ -10,9 +10,9 @@
 Para garantir máxima indexação local nas buscas de "energia solar em Goiânia" e região, o perfil deve ser cadastrado com consistência total em relação aos dados do site e do contrato (NAP Consistency):
 
 *   **Nome da Empresa:** Fort+ Energia Solar
-*   **Categoria Principal:** Empreiteiro de energia solar *(ou Fornecedor de equipamentos de energia solar)*
+*   **Categoria Principal:** Empresa de energia solar *(Categoria dominante dos concorrentes no topo do Maps em Goiânia)*
 *   **Categorias Secundárias:**
-    *   Empresa de energia solar
+    *   Fornecedor de equipamentos de energia solar *(Segunda maior categoria em relevância)*
     *   Serviço de instalação elétrica
     *   Serviços de engenharia
 *   **Endereço Comercial:** Rua Juvercino da Silva Guimarães, Res. Park Solar, Goiânia - GO, CEP: 74470-665.
@@ -150,4 +150,67 @@ O Google monitora onde as fotos da empresa são tiradas para validar a área de 
 O Google cruza os dados do GMB com a internet (site, redes sociais, mapas do telefone). Qualquer divergência derruba a relevância.
 *   **Endereço do Site:** Garanta que o rodapé do site institucional exiba exatamente o mesmo endereço: *Rua Juvercino da Silva Guimarães, Res. Park Solar, Goiânia-GO, CEP: 74470-665*.
 *   **Marcação Schema:** O site oficial já está usando o Schema `SolarEnergyContractor` apontando para esse endereço, o que gera o cruzamento perfeito de autoridade que o robô do Google adora.
+
+---
+
+## 8. Catálogo de Produtos no GMB (Visual e Conversão)
+
+A aba de Produtos fica muito evidente no perfil do GMB em buscas móveis. Devemos cadastrar os principais "combos" de geração residencial/comercial para pescar cliques e dar mais sinais ao robô do Google:
+
+### Produto 1: Sistema Solar Residencial Padrão (Monofásico)
+*   **Nome:** Kit Solar Residencial Padrão (OSDA 610W)
+*   **Categoria:** Energia Solar Residencial
+*   **Preço:** A partir de R$ 9.200,00 *(à vista)*
+*   **Descrição:**
+    > "Sistema completo de energia solar fotovoltaica para residências de médio porte. Incluso: painéis OSDA de 610W de alta eficiência, micro-inversor ou inversor de string homologado, projeto de engenharia próprio da Fort+ e instalação concluída em até 15 dias. Financiamento em até 84x com carência de até 150 dias para a primeira parcela (comece a pagar só depois que economizar, tá bom?)."
+*   **CTA (Botão):** Saiba Mais (Link: `https://fortmaisenergiasolar.com.br`)
+
+### Produto 2: Sistema Solar Comercial
+*   **Nome:** Projeto de Energia Solar para Comércio e Empresas
+*   **Categoria:** Energia Solar Comercial
+*   **Preço:** Sob consulta
+*   **Descrição:**
+    > "Projetos trifásicos robustos projetados para empresas, comércios e galpões industriais. Usamos inversores de alta potência (Solis/Sungrow) e engenharia elétrica própria para maximizar a economia nas faixas tarifárias comerciais. Redução de custos de até 95% na conta de luz corporativa. Fale com a equipe do Adriano Costa e simule o payback."
+*   **CTA (Botão):** Saiba Mais (Link: `https://fortmaisenergiasolar.com.br`)
+
+### Produto 3: Sistema Solar Rural / Agro
+*   **Nome:** Projeto de Energia Solar para Produtor Rural (Agro)
+*   **Categoria:** Energia Solar Agro
+*   **Preço:** Sob consulta
+*   **Descrição:**
+    > "Sistemas fotovoltaicos dimensionados para a realidade de fazendas, chácaras, agroindústrias, sistemas de irrigação e ordenha. Estruturas adaptadas para solo ou telhados rurais. Projetos com engenharia especializada de Goiás. Financie com taxas do plano safra ou fintechs parceiras com até 150 dias de carência."
+*   **CTA (Botão):** Saiba Mais (Link: `https://fortmaisenergiasolar.com.br`)
+
+---
+
+## 9. Perguntas e Respostas da Ficha (Google Q&A)
+
+O Google Q&A permite cadastrar perguntas comuns e respondê-las em nome do proprietário. O próprio Pedro pode cadastrar as perguntas com contas secundárias e o Adriano responde com o perfil oficial do negócio, indexando mais palavras-chave:
+
+### Q1: Qual o prazo médio para instalar o sistema de energia solar da Fort+?
+*   **Resposta do Proprietário (Adriano):**
+    > "Opa meu amigo, tudo bom? A instalação física do sistema residencial é rápida e leva de 1 a 2 dias no telhado. O prazo total de ponta a ponta, desde a assinatura, engenharia e instalação das placas solares até a Equatorial ligar o relógio novo, leva no máximo 15 dias úteis, tá bom?"
+
+### Q2: Quais são as opções de financiamento para colocar placas solares?
+*   **Resposta do Proprietário (Adriano):**
+    > "Blz amigão! A gente trabalha com mais de 7 fintechs e bancos parceiros de energia solar (como Sol Fácil, Sol Agora, BTG, Santander e BV). Aprovamos sem entrada, dividimos em até 84 parcelas e você ganha de 90 a 150 dias de carência pra começar a pagar a primeira parcela. Você paga a parcela com o valor que já economiza da luz, entendeu? Manda um alô no Whats pra simularmos."
+
+### Q3: A Fort+ Energia Solar atende no interior de Goiás?
+*   **Resposta do Proprietário (Adriano):**
+    > "Olá meu amigo, atende sim! Nossa sede fica em Goiânia, mas temos equipe própria e estandes ativos fazendo projetos e instalação de energia solar em Inhumas, Goianira, Trindade, Nerópolis, Aparecida de Goiânia e toda a região metropolitana. Para sistemas maiores, atendemos qualquer cidade de Goiás, tá bom?"
+
+---
+
+## 10. Construção de Citações e NAP (Autoridade Local Extramuros)
+
+Para provar ao Google que a Fort+ é legítima e ativa em Goiás, o endereço da sede e o telefone precisam estar cadastrados exatamente da mesma forma (NAP Consistente) em diretórios comerciais locais na internet. 
+
+Cadastre a Fort+ nos seguintes diretórios de alta relevância para o robô de busca local:
+
+1.  **Facebook Business Page:** Nome do perfil igual, endereço completo e telefone.
+2.  **Yelp Brasil:** Cadastro gratuito focado em prestação de serviços.
+3.  **Apontador:** Diretório de negócios locais líder no Brasil (gera forte link de autoridade local).
+4.  **Guia Mais:** Outro indexador forte usado por mecanismos de busca para corroborar endereços comerciais.
+5.  **Telelistas:** Tradicional lista telefônica digital que o crawler do Google lê para validar NAPs locais.
+
 
