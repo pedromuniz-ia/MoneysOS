@@ -18,6 +18,19 @@
         2. *Energia solar em Goiânia - Solai Brasil Technology* (Rua JI 1, Goiânia) - Nota 4.9
         3. *Solon Energia Solar Ltda* (Alameda Corcovado, Goiânia) - Nota 4.7
 
+### Medição 02 — Palavra-Chave: "Instalação de placas solares"
+*   **Data:** 01/06/2026
+*   **Posição Geral (GMB Rank):** 75º lugar (Invisível)
+*   **Visibilidade do Negócio (Visibility):** 0%
+*   **Dificuldade da Região (Difficulty):** Baixa (LOW)
+*   **Diagnóstico da Grade (Localo Map):**
+    *   Ficha completamente invisível para essa busca em toda a região metropolitana. Todos os pontos do mapa de calor estão marcados como **20+** ou **?**.
+    *   Nenhum ponto verde ou amarelo registrado. É o ponto de partida do absoluto zero.
+    *   **Principais Concorrentes no Top 3:**
+        1. *Nacional Energia Solar* (Av. Independência, St. Aeroporto, Goiânia) - Nota 5.0
+        2. *Goiás Energia Solar* (Av. C-4 - Jardim América, Goiânia) - Nota 4.8
+        3. *Engesoll Energia solar - Engenharia Fotovoltaica* (Av. Mangalô, Goiânia) - Nota 5.0
+
 ---
 
 ## 2. As 3 Palavras-Chave Estratégicas Recomendadas
