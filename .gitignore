@@ -32,3 +32,7 @@ node_modules/
 # Drop zone do usuário (só o README vai versionado)
 dados/*
 !dados/README.md
+
+# Saídas pontuais pesadas de imagens
+saidas/GMB-fotos-prontas/
+saidas/originais-chatgpt/
