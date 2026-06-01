@@ -3,12 +3,20 @@
 > Documento de acompanhamento do rank local no Google Maps da Fort+ Energia Solar.
 > Criado em: 01/06/2026 — Ponto de partida para a geração de valor local.
 
----
-
 ## 1. Status Inicial em 01/06/2026
 
-*   **Situação Atual:** Ficha ativa no Google Maps (`https://g.page/r/CTz5FJJO1bhmEAI/review`), mas sem relevância ou posicionamento no Top 3 (Local Pack) nas buscas locais fora do raio imediato da sede.
-*   **Ação de Registro:** Salvar os prints da tela de busca e dos relatórios de rank iniciais do Localo nesta mesma pasta com os nomes `rank-inicial-01-06-24_01.png` e `rank-inicial-01-06-24_02.png` para termos o marco zero de comparação.
+### Medição 01 — Palavra-Chave: "Empresa de energia solar"
+*   **Data:** 01/06/2026
+*   **Posição Geral (GMB Rank):** 12º lugar
+*   **Visibilidade do Negócio (Visibility):** 20%
+*   **Dificuldade da Região (Difficulty):** Baixa (LOW)
+*   **Diagnóstico da Grade (Localo Map):**
+    *   A grande maioria dos pontos na região metropolitana de Goiânia, Goianira, Aparecida e Senador Canedo está em **20+** (pontos vermelhos fora do ranking) ou **?** (azul, indicando falta de relevância suficiente).
+    *   O melhor ponto capturado na região fica na transição da área metropolitana norte (região de Goianira/Goiânia Noroeste) com a posição **17**.
+    *   **Principais Concorrentes no Top 3:**
+        1. *Nacional Energia Solar* (Av. Independência, St. Aeroporto, Goiânia) - Nota 5.0
+        2. *Energia solar em Goiânia - Solai Brasil Technology* (Rua JI 1, Goiânia) - Nota 4.9
+        3. *Solon Energia Solar Ltda* (Alameda Corcovado, Goiânia) - Nota 4.7
 
 ---
 
