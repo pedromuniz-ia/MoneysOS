@@ -78,7 +78,7 @@ O Google valoriza muito imagens reais enviadas pela própria empresa. Evite foto
 Avaliações 5 estrelas são o fator número 1 de ranqueamento no Maps. O Adriano deve enviar o link curto de avaliação para cada cliente logo após a finalização da instalação.
 
 ### Como o Adriano humano pede a avaliação no WhatsApp:
-> "Meu amigo, tudo na paz? Terminamos tudo aí e seu sistema já tá rodando. Se você puder nos dar uma força, me deixa uma avaliação lá no Google falando o que achou do nosso serviço? Ajuda muito a gente a crescer aqui em Goiás, tá bom? Segue o link rápido: [Inserir link do GMB]"
+> "Meu amigo, tudo na paz? Terminamos tudo aí e seu sistema já tá rodando. Se você puder nos dar uma força, me deixa uma avaliação lá no Google falando o que achou do nosso serviço? Ajuda muito a gente a crescer aqui em Goiás, tá bom? Segue o link rápido: https://g.page/r/CTz5FJJO1bhmEAI/review"
 
 ### Templates de Resposta no Tom do Adriano (Sempre responder todas):
 
@@ -108,7 +108,7 @@ Posts no Google Meu Negócio duram 7 dias em destaque, mas ajudam a sinalizar ao
 *   **Tipo:** Oferta
 *   **Imagem:** Arte promocional com a TV de 43" e a Camisa da Seleção
 *   **Texto:**
-    > "Opa irmão, tá sabendo da novidade? A Fort+ Energia Solar tá de plantão nas praças da região! E preparamos uma condição única para este mês: fechando o seu sistema solar residencial com a gente, você ganha na hora uma TV de 43 polegadas pra assistir aos jogos mais uma camisa oficial da Seleção personalizada com o seu nome! É isso mesmo, zero custo de entrada, parcelas que cabem no seu bolso e até 150 dias de carência pra começar a pagar. Venha visitar nosso estande ou simule pelo WhatsApp."
+    > "Opa irmão, tá sabendo da novidade? A Fort+ Energia Solar tá de plantão nas praças da região! E preparamos uma condition única para este mês: fechando o seu sistema solar residencial com a gente, você ganha na hora uma TV de 43 polegadas pra assistir aos jogos mais uma camisa oficial da Seleção personalizada com o seu nome! É isso mesmo, zero custo de entrada, parcelas que cabem no seu bolso e até 150 dias de carência pra começar a pagar. Venha visitar nosso estande ou simule pelo WhatsApp."
 *   **Botão (CTA):** Saiba Mais (Link da Landing Page)
 
 ### Post 3: Condições de Financiamento Sem Entrada
@@ -124,3 +124,30 @@ Posts no Google Meu Negócio duram 7 dias em destaque, mas ajudam a sinalizar ao
 *   **Texto:**
     > "Sua empresa tá gastando muito com ar-condicionado e maquinário? A energia solar é o melhor investimento pra aumentar a margem do seu negócio, irmão. Nossos projetos comerciais têm retorno rápido, durabilidade de mais de 20 anos e baixíssima manutenção. Fale com a gente e descubra como tirar esse custo mensal das costas da sua empresa."
 *   **Botão (CTA):** Enviar mensagem / WhatsApp
+
+---
+
+## 7. Como Acelerar a Relevância do GMB (Sair do Limbo de Rank)
+
+Se o perfil já existe mas não aparece nas primeiras posições (Gargalo de Relevância), o algoritmo do Google está desvalorizando a ficha por falta de sinais de autoridade local. Para reverter isso e começar a ranquear, aplique estas 4 alavancas práticas:
+
+### 1. Palavras-Chave Semânticas nas Respostas do Adriano
+O Google indexa o texto que você escreve ao responder os clientes. Nunca responda com um simples "Obrigado!". Adriano deve incluir palavras-chave de intenção local de forma natural:
+*   *Errado:* "Valeu pelo feedback!"
+*   *Certo:* "Muito obrigado pela avaliação, meu irmão! Entregar esse projeto de *energia solar em Goiânia* com placas de alta qualidade é a nossa missão. Aproveite a economia!"
+*   *Keywords para pulverizar nas respostas:* "instalação de energia solar em Goiás", "painel solar fotovoltaico", "limpeza de placas solares", "economia na conta de energia".
+
+### 2. Pedir Palavras-Chave Específicas aos Clientes (Gatilho de Rank)
+O robô do Google lê os termos que os clientes usam nas avaliações. Quando o Adriano for pedir a avaliação com o link (`https://g.page/r/CTz5FJJO1bhmEAI/review`), ele pode dar uma leve sugestão:
+> "Se puder, comenta na avaliação o que achou da nossa *agilidade*, dos *painéis solares* ou da *economia de energia*, tá bom? Ajuda muito a gente!"
+
+### 3. Geotagging de Imagens de Campo (Sinal Geográfico)
+O Google monitora onde as fotos da empresa são tiradas para validar a área de atendimento real.
+*   Sempre tire fotos das instalações usando o celular **com a localização (GPS) ativada**.
+*   Antes de subir as fotos no painel do GMB, renomeie os arquivos com nomes descritivos locais (ex: `energia-solar-residencial-goianira.jpg`, `instalacao-placas-solares-trindade.jpg`, `projeto-solar-goiania-park-solar.jpg`) em vez de deixar `IMG_2940.jpg`.
+
+### 4. Consistência Absoluta de Dados (NAP Consistency)
+O Google cruza os dados do GMB com a internet (site, redes sociais, mapas do telefone). Qualquer divergência derruba a relevância.
+*   **Endereço do Site:** Garanta que o rodapé do site institucional exiba exatamente o mesmo endereço: *Rua Juvercino da Silva Guimarães, Res. Park Solar, Goiânia-GO, CEP: 74470-665*.
+*   **Marcação Schema:** O site oficial já está usando o Schema `SolarEnergyContractor` apontando para esse endereço, o que gera o cruzamento perfeito de autoridade que o robô do Google adora.
+
