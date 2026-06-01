@@ -31,6 +31,44 @@
         2. *Goiás Energia Solar* (Av. C-4 - Jardim América, Goiânia) - Nota 4.8
         3. *Engesoll Energia solar - Engenharia Fotovoltaica* (Av. Mangalô, Goiânia) - Nota 5.0
 
+### Medição 03 — Palavra-Chave: "Energia Solar Goianira"
+*   **Data:** 01/06/2026
+*   **Posição Geral (GMB Rank):** 28º lugar
+*   **Visibilidade do Negócio (Visibility):** 11%
+*   **Dificuldade da Região (Difficulty):** Baixa (LOW)
+*   **Diagnóstico da Grade (Localo Map):**
+    *   Quase toda a grade de Goianira e entorno está com pontos vermelhos **20+** ou sem dados **?**.
+    *   Há um ponto amarelo registrado com posicionamento próximo de **10** perto de Goianira.
+    *   **Principais Concorrentes no Top 3:**
+        1. *Engesoll Energia solar - Engenharia Fotovoltaica* (Av. Mangalô, Goiânia) - Nota 5.0
+        2. *Goiás Energia Solar* (Av. C-4, Goiânia) - Nota 4.8
+        3. *Forte Energia* (R. SC 9, Goiânia) - Nota 5.0 *(Concorrente com nome muito parecido!)*
+
+### Medição 04 — Palavra-Chave: "Energia Solar Goiânia"
+*   **Data:** 01/06/2026
+*   **Posição Geral (GMB Rank):** 28º lugar
+*   **Visibilidade do Negócio (Visibility):** 7%
+*   **Dificuldade da Região (Difficulty):** Baixa (LOW)
+*   **Diagnóstico da Grade (Localo Map):**
+    *   Ficha com baixa relevância na capital. A maioria dos pontos está em **20+** ou **?**.
+    *   Há um ponto laranja registrado na posição **13** na região norte de Goiânia.
+    *   **Principais Concorrentes no Top 3:**
+        1. *Energia solar em Goiânia - Solai Brasil Technology* (Rua JI 1, Goiânia) - Nota 4.9
+        2. *Nacional Energia Solar* (Av. Independência, Goiânia) - Nota 5.0
+        3. *Goiás Energia Solar* (Av. C-4, Goiânia) - Nota 4.8
+
+### Medição 05 — Palavra-Chave: "Energia Solar Trindade"
+*   **Data:** 01/06/2026
+*   **Posição Geral (GMB Rank):** 34º lugar
+*   **Visibilidade do Negócio (Visibility):** 0%
+*   **Dificuldade da Região (Difficulty):** Baixa (LOW)
+*   **Diagnóstico da Grade (Localo Map):**
+    *   Ficha totalmente invisível em Trindade. Todos os nós da grade estão em **20+** ou **?**.
+    *   **Principais Concorrentes no Top 3:**
+        1. *5G Energia Solar* (Alameda das Gardênias, Trindade) - Nota 5.0 *(Concorrente local forte em Trindade)*
+        2. *SET SOLAR - ENERGIA SOLAR* (Av. Manoel Monteiro, Trindade) - Nota 5.0
+        3. *Elite Tecnologia Energia Solar* (Rua Das Imbuias, Trindade) - Nota 5.0
+
 ---
 
 ## 2. As 3 Palavras-Chave Estratégicas Recomendadas
