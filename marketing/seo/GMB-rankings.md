@@ -1,0 +1,65 @@
+# Histórico de Ranqueamento e Palavras-Chave do GMB — Fort+
+
+> Documento de acompanhamento do rank local no Google Maps da Fort+ Energia Solar.
+> Criado em: 01/06/2026 — Ponto de partida para a geração de valor local.
+
+---
+
+## 1. Status Inicial em 01/06/2026
+
+*   **Situação Atual:** Ficha ativa no Google Maps (`https://g.page/r/CTz5FJJO1bhmEAI/review`), mas sem relevância ou posicionamento no Top 3 (Local Pack) nas buscas locais fora do raio imediato da sede.
+*   **Ação de Registro:** Salvar os prints da tela de busca e dos relatórios de rank iniciais do Localo nesta mesma pasta com os nomes `rank-inicial-01-06-24_01.png` e `rank-inicial-01-06-24_02.png` para termos o marco zero de comparação.
+
+---
+
+## 2. As 3 Palavras-Chave Estratégicas Recomendadas
+
+Para atrair clientes prontos para comprar e também capturar o volume geográfico das cidades-alvo, focaremos nestes 3 grupos semânticos:
+
+### 🌟 1. "Empresa de energia solar" (Intenção Comercial Máxima)
+*   **Por que trabalhar:** É o termo com maior intenção de contratação direta. O usuário que pesquisa isso não quer tirar dúvidas teóricas, ele quer encontrar uma empresa estruturada para solicitar um orçamento.
+*   **Como aplicar no GMB:** 
+    *   Configurar como uma das categorias da ficha.
+    *   Inserir na descrição da empresa (ex: *"Somos uma **empresa de energia solar** com engenharia própria..."*).
+    *   Usar nas respostas de reviews.
+
+### 📍 2. "Energia solar + [Cidade]" (Foco em Volume Geográfico e Estandes)
+*   **Exemplos:** "energia solar inhumas", "energia solar goianira", "energia solar trindade".
+*   **Por que trabalhar:** É o termo de maior volume local. Quando o Adriano monta o estande físico em uma cidade, as pessoas buscam pela marca ou pelo termo da cidade no Google para checar se a empresa é local e confiável.
+*   **Como aplicar no GMB:**
+    *   Inserir a cidade nos posts semanais do GMB (Google Updates) conforme a agenda dos estandes.
+    *   Estimular clientes dessas cidades a citarem a localidade em suas avaliações.
+
+### 🛠️ 3. "Instalação de placas solares" (Intenção Transacional/Serviço)
+*   **Por que trabalhar:** Captura a busca pelo serviço exato da obra. Como a Fort+ tem como grande diferencial a **agilidade de instalação em até 15 dias**, essa palavra posiciona a empresa diretamente para quem já decidiu comprar e quer saber quem instala melhor e mais rápido.
+*   **Como aplicar no GMB:**
+    *   Adicionar como serviço explícito com descrição otimizada.
+    *   Incorporar nas respostas de avaliações (ex: *"Ficamos muito contentes em fazer a **instalação de placas solares** da sua casa..."*).
+
+---
+
+## 3. Plano de Geração de Valor (Curto, Médio e Longo Prazo)
+
+```mermaid
+graph TD
+    A[Curto Prazo: Configuração & Posts] --> B[Médio Prazo: Avaliações com Keywords]
+    B --> C[Longo Prazo: Domínio do Maps & Tráfego Orgânico]
+    style A fill:#ea580c,stroke:#333,stroke-width:2px,color:#fff
+    style B fill:#ca8a04,stroke:#333,stroke-width:2px,color:#fff
+    style C fill:#15803d,stroke:#333,stroke-width:2px,color:#fff
+```
+
+### 🟩 Curto Prazo (Próximas 2 semanas): Organização da Casa
+*   **O que fazer:** Ajustar as categorias da ficha, preencher a descrição otimizada de 750 caracteres e os serviços conforme o documento de otimização.
+*   **Frequência:** Postar 1 atualização por semana no GMB sobre a localização do estande (ex: Inhumas esta semana).
+*   **Resultado esperado:** Sinalizar ao robô do Google que a ficha está ativa, começando a registrar impressões nas primeiras buscas de Inhumas e Goianira.
+
+### 🟨 Médio Prazo (1 a 3 meses): Coleta de Prova Social e Relevância
+*   **O que fazer:** Implementar o envio sistemático do link de avaliações pelo Adriano. Geotaggar todas as fotos de obras com o nosso script Python antes de subir na ficha.
+*   **Frequência:** Tentar obter pelo menos 2 a 3 novos reviews 5 estrelas por semana com palavras-chave recomendadas.
+*   **Resultado esperado:** Subir para o Top 5 no Maps em Inhumas, Goianira e Trindade. Aumento nas chamadas telefônicas e cliques para rota gerados direto pelo Maps.
+
+### 🟦 Longo Prazo (3 a 6 meses): Domínio de Área de Atendimento
+*   **O que fazer:** Sincronizar as páginas de SEO local do site institucional com a ficha do Google Maps. Responder 100% das avaliações com keywords.
+*   **Frequência:** Análise mensal do grid de posicionamento (Localo) para identificar quais bairros/pontos ainda estão vermelhos e direcionar novas fotos geotagged para lá.
+*   **Resultado esperado:** Posição Top 3 (Local Pack) consolidada em Goiânia e cidades vizinhas. A ficha do Maps vira um canal passivo de novos leads qualificados diários sem custo de anúncios.
