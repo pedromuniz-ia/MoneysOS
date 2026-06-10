@@ -36,3 +36,15 @@ dados/*
 # Saídas pontuais pesadas de imagens
 saidas/GMB-fotos-prontas/
 saidas/originais-chatgpt/
+
+# Chaves e credenciais
+.env
+
+# Arquivos de mídia pesados
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+*.m4a
+*.crdownload
