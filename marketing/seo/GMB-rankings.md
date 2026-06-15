@@ -139,4 +139,12 @@ Fizemos uma medição parcial para checar a tração inicial das otimizações. 
     *   *Posição Inicial (01/06):* 28º lugar
     *   *Posição Atual (15/06):* **85º lugar** (Queda de 57 posições - Alerta de Relevância na Capital)
     *   *Prints comprobatórios:* [energia-solar-goiania-15-06-2026.png](file:///g:/Meu%20Drive/Clientes/Fort+%20Energia%20Solar/marketing/seo/rankings-prints/energia-solar-goiania-15-06-2026.png)
-*   *(Aguardando análise dos outros prints para consolidar as novas posições das demais palavras-chave: "Empresa de energia solar", "Instalação de placas solares" e "Energia Solar Trindade")*
+*   **Palavra-Chave: "Instalação de placas solares"**
+    *   *Posição Inicial (01/06):* 75º lugar
+    *   *Posição Atual (15/06):* **81º lugar** (Queda de 6 posições)
+    *   *Prints comprobatórios:* [instalacao-placas-solares-15-06-2026.png](file:///g:/Meu%20Drive/Clientes/Fort+%20Energia%20Solar/marketing/seo/rankings-prints/instalacao-placas-solares-15-06-2026.png)
+*   **Palavra-Chave: "Energia Solar Trindade"**
+    *   *Posição Inicial (01/06):* 34º lugar
+    *   *Posição Atual (15/06):* **33º lugar** (Subiu 1 posição)
+    *   *Prints comprobatórios:* [energia-solar-trindade-15-06-2026.png](file:///g:/Meu%20Drive/Clientes/Fort+%20Energia%20Solar/marketing/seo/rankings-prints/energia-solar-trindade-15-06-2026.png)
+*   *(Aguardando análise dos outros prints para consolidar a nova posição da palavra-chave restante: "Empresa de energia solar")*
