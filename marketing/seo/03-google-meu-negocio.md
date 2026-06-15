@@ -80,6 +80,20 @@ Avaliações 5 estrelas são o fator número 1 de ranqueamento no Maps. O Adrian
 ### Como o Adriano humano pede a avaliação no WhatsApp:
 > "Meu amigo, tudo na paz? Terminamos tudo aí e seu sistema já tá rodando. Se você puder nos dar uma força, me deixa uma avaliação lá no Google falando o que achou do nosso serviço? Ajuda muito a gente a crescer aqui em Goiás, tá bom? Segue o link rápido: https://g.page/r/CTz5FJJO1bhmEAI/review"
 
+### Mensagens Prontas para Clientes (Estratégia de Cópia Rápida)
+O Adriano pode enviar esta lista no WhatsApp para o cliente recente escolher um texto, copiar e colar no link de avaliação:
+
+*   **⭐ Comentário 1:** "Estava procurando uma empresa de energia solar em Goiânia e encontrei a Fort+. Foi uma das melhores escolhas que fiz para minha residência. Instalação rápida, suporte excelente e acabamento impecável."
+*   **⭐ Comentário 2:** "A Fort+ é uma empresa de energia solar extremamente competente. O Adriano e o Douglas cuidam de cada detalhe, desde o projeto técnico até a instalação das placas solares. Recomendo muito."
+*   **⭐ Comentário 3:** "Se você procura um orçamento de energia solar em Goiânia, pode chamar eles sem medo. Atendimento diferenciado, transparência nos valores e instalação de placas solares muito rápida."
+*   **⭐ Comentário 4:** "Depois de cotar com várias empresas, finalmente encontrei uma empresa de energia solar em Goiânia que entrega o que promete. A instalação das placas solares foi concluída antes do prazo."
+*   **⭐ Comentário 5:** "Excelente empresa de energia solar. Solicitei um orçamento de energia solar, tiraram todas as minhas dúvidas sobre o inversor solar e a instalação das placas solares ficou perfeita."
+*   **⭐ Comentário 6:** "A melhor empresa de energia solar em Goiânia! Atendimento impecável, equipe técnica muito caprichosa com a instalação de placas solares e suporte rápido com a Equatorial."
+*   **⭐ Comentário 7:** "A Fort+ Energia Solar é diferenciada. Explicam tudo sobre a geração de energia, ajudam a escolher o melhor inversor solar e fazem a instalação de placas solares com extrema agilidade."
+*   **⭐ Comentário 8:** "Quem busca um orçamento de energia solar em Goiânia para economizar de verdade precisa conhecer a Fort+. Tive o retorno do investimento muito rápido e o pós-venda deles é de excelência."
+*   **⭐ Comentário 9:** "Pesquisei muito sobre instalação de placas solares em Goiânia e hoje tenho certeza de que a Fort+ foi a escolha certa. Atendimento transparente e eficiência na geração de energia."
+*   **⭐ Comentário 10:** "Profissionalismo impecável! Uma empresa de energia solar em Goiânia que realmente entrega qualidade na instalação das placas solares e no suporte técnico. Super recomendo."
+
 ### Templates de Resposta no Tom do Adriano (Sempre responder todas):
 
 #### Resposta 1 (Padrão/Geral):
