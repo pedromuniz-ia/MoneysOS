@@ -135,4 +135,8 @@ Fizemos uma medição parcial para checar a tração inicial das otimizações. 
     *   *Posição Inicial (01/06):* 28º lugar
     *   *Posição Atual (15/06):* **9º lugar** (Subiu 19 posições, entrando no Top 10)
     *   *Prints comprobatórios:* [energia-solar-goianira-15-06-2026.png](file:///g:/Meu%20Drive/Clientes/Fort+%20Energia%20Solar/marketing/seo/rankings-prints/energia-solar-goianira-15-06-2026.png)
-*   *(Aguardando análise dos outros prints para consolidar as novas posições das demais palavras-chave: "Empresa de energia solar", "Instalação de placas solares", "Energia Solar Goiânia" e "Energia Solar Trindade")*
+*   **Palavra-Chave: "Energia Solar Goiânia"**
+    *   *Posição Inicial (01/06):* 28º lugar
+    *   *Posição Atual (15/06):* **85º lugar** (Queda de 57 posições - Alerta de Relevância na Capital)
+    *   *Prints comprobatórios:* [energia-solar-goiania-15-06-2026.png](file:///g:/Meu%20Drive/Clientes/Fort+%20Energia%20Solar/marketing/seo/rankings-prints/energia-solar-goiania-15-06-2026.png)
+*   *(Aguardando análise dos outros prints para consolidar as novas posições das demais palavras-chave: "Empresa de energia solar", "Instalação de placas solares" e "Energia Solar Trindade")*
