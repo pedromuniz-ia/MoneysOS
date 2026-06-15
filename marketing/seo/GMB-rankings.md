@@ -73,27 +73,25 @@
 
 ## 2. As 3 Palavras-Chave Estratégicas Recomendadas
 
-Para atrair clientes prontos para comprar e também capturar o volume geográfico das cidades-alvo, focaremos nestes 3 grupos semânticos:
+Para atrair tomadores de decisão de alto consumo (empresas com faturamento comercial, produtores rurais e proprietários de veículos elétricos) que utilizam o Google de forma racional e baseada em dados, focaremos nestes 3 grupos semânticos:
 
-### 🌟 1. "Empresa de energia solar" (Intenção Comercial Máxima)
-*   **Por que trabalhar:** É o termo com maior intenção de contratação direta. O usuário que pesquisa isso não quer tirar dúvidas teóricas, ele quer encontrar uma empresa estruturada para solicitar um orçamento.
+### 🌟 1. "Empresa de energia solar em Goiânia" (Intenção de Credibilidade)
+*   **Por que trabalhar:** É o termo com maior intenção de contratação direta na capital. O cliente corporativo ou rural busca segurança jurídica e engenharia própria, pesquisando ativamente por integradoras estabelecidas em Goiânia para garantir suporte de longo prazo.
 *   **Como aplicar no GMB:** 
-    *   Configurar como uma das categorias da ficha.
-    *   Inserir na descrição da empresa (ex: *"Somos uma **empresa de energia solar** com engenharia própria..."*).
-    *   Usar nas respostas de reviews.
+    *   Manter como categoria principal e secundária.
+    *   Inserir na descrição da empresa e nas respostas de avaliações (ex: *"Somos uma **empresa de energia solar em Goiânia** focada em engenharia de alta performance..."*).
 
-### 📍 2. "Energia solar + [Cidade]" (Foco em Volume Geográfico e Estandes)
-*   **Exemplos:** "energia solar inhumas", "energia solar goianira", "energia solar trindade".
-*   **Por que trabalhar:** É o termo de maior volume local. Quando o Adriano monta o estande físico em uma cidade, as pessoas buscam pela marca ou pelo termo da cidade no Google para checar se a empresa é local e confiável.
+### 📊 2. "Orçamento energia solar" (Intenção de Conversão Racional)
+*   **Por que trabalhar:** É o termo mais sugerido pelo autocomplete do Google quando o cliente busca viabilidade de custo e simulações. Captura o comprador racional na etapa de cotação e análise de payback de sistemas de médio e grande porte.
 *   **Como aplicar no GMB:**
-    *   Inserir a cidade nos posts semanais do GMB (Google Updates) conforme a agenda dos estandes.
-    *   Estimular clientes dessas cidades a citarem a localidade em suas avaliações.
+    *   Utilizar como âncora nas avaliações enviadas a clientes (ex: *"solicitei um **orçamento de energia solar em Goiânia** com a Fort+..."*).
+    *   Incluir chamadas para ação (CTA) nos posts e produtos direcionando para a página de orçamento.
 
-### 🛠️ 3. "Instalação de placas solares" (Intenção Transacional/Serviço)
-*   **Por que trabalhar:** Captura a busca pelo serviço exato da obra. Como a Fort+ tem como grande diferencial a **agilidade de instalação em até 15 dias**, essa palavra posiciona a empresa diretamente para quem já decidiu comprar e quer saber quem instala melhor e mais rápido.
+### 🚜 3. "Energia solar para empresas" / "Energia solar rural" (Intenção de Aplicação Comercial/Agro)
+*   **Por que trabalhar:** Direciona a relevância da ficha para os mercados de alta capacidade. Captura o empresário focado em reduzir custos fixos/margem operacional e o produtor rural interessado em irrigação, pecuária e linhas de financiamento agro (FINAME/crédito rural).
 *   **Como aplicar no GMB:**
-    *   Adicionar como serviço explícito com descrição otimizada.
-    *   Incorporar nas respostas de avaliações (ex: *"Ficamos muito contentes em fazer a **instalação de placas solares** da sua casa..."*).
+    *   Cadastrar nos serviços e na aba de produtos com descrições voltadas a CNPJ e fazendas.
+    *   Injetar termos como *"energia solar comercial"* e *"energia solar rural"* nos posts de atualizações.
 
 ---
 
