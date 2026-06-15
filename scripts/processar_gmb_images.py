@@ -63,10 +63,13 @@ def converter_para_racionais_exif(val, ref_tags):
     
     return (graus_racional, minutos_racional, segundos_racional), ref
 
-def aplicar_geotag(caminho_imagem, latitude, longitude):
+def aplicar_geotag(caminho_imagem, latitude, longitude, titulo=None, assunto=None, keywords=None):
     """
-    Injeta as coordenadas GPS especificadas nos metadados EXIF da imagem.
+    Injeta as coordenadas GPS especificadas e metadados ricos de SEO (XPTitle, XPSubject, XPKeywords, Rating)
+    nos metadados EXIF da imagem conforme as diretrizes avançadas de SEO local.
     """
+    exif_dict = piexif.load(caminho_imagem)
+    
     # Prepara os dados GPS EXIF
     lat_racionais, lat_ref = converter_para_racionais_exif(latitude, ("S", "N"))
     lon_racionais, lon_ref = converter_para_racionais_exif(longitude, ("W", "E"))
@@ -77,11 +80,25 @@ def aplicar_geotag(caminho_imagem, latitude, longitude):
         piexif.GPSIFD.GPSLongitudeRef: lon_ref.encode('utf-8'),
         piexif.GPSIFD.GPSLongitude: lon_racionais,
     }
+    exif_dict["GPS"] = gps_ifd
     
-    exif_dict = {"GPS": gps_ifd}
+    # Injeta metadados de SEO padrão se não fornecidos
+    if not titulo:
+        nome_arquivo = os.path.basename(caminho_imagem)
+        titulo = nome_arquivo.replace("-", " ").replace(".jpg", "").title() + " - Fort+ Energia Solar"
+    if not assunto:
+        assunto = "Energia Solar Fotovoltaica em Goiás - Projetos e Instalações"
+    if not keywords:
+        keywords = "energia solar;placas solares;empresa de energia solar;energia solar goias;fort+ energia solar"
+        
+    exif_dict['0th'][piexif.ImageIFD.XPTitle] = titulo.encode('utf-16-le')
+    exif_dict['0th'][piexif.ImageIFD.XPSubject] = assunto.encode('utf-16-le')
+    exif_dict['0th'][piexif.ImageIFD.XPKeywords] = keywords.encode('utf-16-le')
+    exif_dict['0th'][piexif.ImageIFD.XPAuthor] = "Fort+ Energia Solar".encode('utf-16-le')
+    exif_dict['0th'][piexif.ImageIFD.Rating] = 5
+    exif_dict['0th'][piexif.ImageIFD.RatingPercent] = 99
+    
     exif_bytes = piexif.dump(exif_dict)
-    
-    # Injeta o EXIF na imagem salva
     piexif.insert(exif_bytes, caminho_imagem)
 
 def processar():
@@ -144,4 +161,10 @@ def processar():
     print("=" * 60)
 
 if __name__ == "__main__":
+    import sys
+    try:
+        sys.stdout.reconfigure(encoding='utf-8')
+        sys.stderr.reconfigure(encoding='utf-8')
+    except AttributeError:
+        pass
     processar()
