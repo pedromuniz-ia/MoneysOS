@@ -122,3 +122,17 @@ graph TD
 *   **O que fazer:** Sincronizar as páginas de SEO local do site institucional com a ficha do Google Maps. Responder 100% das avaliações com keywords.
 *   **Frequência:** Análise mensal do grid de posicionamento (Localo) para identificar quais bairros/pontos ainda estão vermelhos e direcionar novas fotos geotagged para lá.
 *   **Resultado esperado:** Posição Top 3 (Local Pack) consolidada em Goiânia e cidades vizinhas. A ficha do Maps vira um canal passivo de novos leads qualificados diários sem custo de anúncios.
+
+---
+
+## 4. Evolução dos Rankings (Acompanhamento)
+
+### Medição em 15/06/2026
+
+Fizemos uma medição parcial para checar a tração inicial das otimizações. Os resultados mostram um crescimento acelerado em cidades metropolitanas:
+
+*   **Palavra-Chave: "Energia Solar Goianira"**
+    *   *Posição Inicial (01/06):* 28º lugar
+    *   *Posição Atual (15/06):* **9º lugar** (Subiu 19 posições, entrando no Top 10)
+    *   *Prints comprobatórios:* [energia-solar-goianira-15-06-2026.png](file:///g:/Meu%20Drive/Clientes/Fort+%20Energia%20Solar/marketing/seo/rankings-prints/energia-solar-goianira-15-06-2026.png)
+*   *(Aguardando análise dos outros prints para consolidar as novas posições das demais palavras-chave: "Empresa de energia solar", "Instalação de placas solares", "Energia Solar Goiânia" e "Energia Solar Trindade")*
