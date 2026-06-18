@@ -11,10 +11,11 @@ Operação de marketing digital, tráfego pago e automação de atendimento por 
 - `_memoria/` — quem é a empresa, como falamos, foco atual
 - `identidade/` — marca aplicada em tudo que o sistema gera (design guide, logo)
 - `marketing/` — campanhas, criativos, anúncios, SEO e posts
+  - `marketing/social-media/` — operação de redes (estratégia, criativos, legendas, posts, destaques)
 - `saidas/` — relatórios de performance, emails, roteiros de rádio/blitz
 - `dados/` — planilhas de preços, dados para análise
 - `templates/` — templates de perfis e skills
-- `.agents/` — ferramentas e skills carregadas (abrir, seo, carrossel, etc.)
+- `.agents/` e `.claude/` — skills carregadas (abrir, seo, carrossel, post-estatico, destaques, legenda, etc.)
 
 ---
 
@@ -132,3 +133,5 @@ Quando o usuário pedir skill nova:
 - [x] Google Meu Negócio (Perfil otimizado local)
 - [x] Cloudflare Pages (Deploy do site institucional `fortmaisenergiasolar.com.br`)
 - [x] Resend (Email automatizado de formulários)
+- [x] Figma (via MCP) — produção de posts estáticos e capas de destaques do Instagram (skills `/post-estatico` e `/destaques`)
+- [x] AssemblyAI — transcrição de criativos/áudios (chave em `~/.env`)

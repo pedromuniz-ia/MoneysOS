@@ -1,0 +1,61 @@
+;;
+;; Domain:     logoscompany.online.
+;; Exported:   2026-06-01 19:04:54
+;;
+;; This file is intended for use for informational and archival
+;; purposes ONLY and MUST be edited before use on a production
+;; DNS server.  In particular, you must:
+;;   -- update the SOA record with the correct authoritative name server
+;;   -- update the SOA record with the contact e-mail address information
+;;   -- update the NS record(s) with the authoritative name servers for this domain.
+;;
+;; For further information, please consult the BIND documentation
+;; located on the following website:
+;;
+;; http://www.isc.org/
+;;
+;; And RFC 1035:
+;;
+;; http://www.ietf.org/rfc/rfc1035.txt
+;;
+;; Please note that we do NOT offer technical support for any use
+;; of this zone data, the BIND name server, or any other third-party
+;; DNS software.
+;;
+;; Use at your own risk.
+;; SOA Record
+logoscompany.online	3600	IN	SOA	matt.ns.cloudflare.com. dns.cloudflare.com. 2053200729 10000 2400 604800 3600
+
+;; NS Records
+logoscompany.online.	86400	IN	NS	matt.ns.cloudflare.com.
+logoscompany.online.	86400	IN	NS	samara.ns.cloudflare.com.
+
+;; A Records
+vpn.logoscompany.online.	1	IN	A	2.24.93.57 ; cf_tags=cf-proxied:false
+vps02.logoscompany.online.	1	IN	A	2.24.93.57 ; cf_tags=cf-proxied:false
+
+;; CNAME Records
+chatwoot.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+evogo.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+evo.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+gotenberg.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+grafana.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+hooks-vps02.logoscompany.online.	1	IN	CNAME	735e578b-3529-4fae-b766-35c2bd890a9d.cfargotunnel.com. ; cf_tags=cf-proxied:true
+logoscompany.online.	1	IN	CNAME	logos-astro-lp.pages.dev. ; cf_tags=cf-proxied:true
+lp.logoscompany.online.	1	IN	CNAME	bm-buddy-check.pages.dev. ; cf_tags=cf-proxied:true
+n8n-vps02.logoscompany.online.	1	IN	CNAME	735e578b-3529-4fae-b766-35c2bd890a9d.cfargotunnel.com. ; cf_tags=cf-proxied:true
+painel.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+painel-vps02.logoscompany.online.	1	IN	CNAME	735e578b-3529-4fae-b766-35c2bd890a9d.cfargotunnel.com. ; cf_tags=cf-proxied:true
+paperclip.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+prices.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+prometheus.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+proposta.logoscompany.online.	1	IN	CNAME	proposta-2zw.pages.dev. ; cf_tags=cf-proxied:true
+prospectai.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+twenty.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+uptime.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+webhooks.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+workflows.logoscompany.online.	1	IN	CNAME	3f375e96-43c5-4461-a1a8-bc98fe788114.cfargotunnel.com. ; cf_tags=cf-proxied:true
+www.logoscompany.online.	1	IN	CNAME	logoscompany.online. ; cf_tags=cf-proxied:false
+
+;; TXT Records
+logoscompany.online.	3600	IN	TXT	"google-site-verification=lZWDp5MHIeA6gcEiZNqLyzBreYBgVYmTaAcUWvA2PF0"

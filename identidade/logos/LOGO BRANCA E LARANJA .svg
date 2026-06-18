@@ -1,0 +1,1903 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2026 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="786.231mm" height="353.404mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 26349.06 11843.67"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#FEFEFE;stroke-width:6.7;stroke-miterlimit:22.9256}
+    .fil2 {fill:none}
+    .fil58 {fill:#FEFEFE;fill-rule:nonzero}
+    .fil59 {fill:#F5811E;fill-rule:nonzero}
+    .fil21 {fill:url(#id273)}
+    .fil62 {fill:url(#id274)}
+    .fil63 {fill:url(#id275)}
+    .fil42 {fill:url(#id276)}
+    .fil27 {fill:url(#id277)}
+    .fil41 {fill:url(#id278)}
+    .fil49 {fill:url(#id279)}
+    .fil48 {fill:url(#id280)}
+    .fil12 {fill:url(#id281)}
+    .fil6 {fill:url(#id282)}
+    .fil3 {fill:url(#id283)}
+    .fil52 {fill:url(#id284)}
+    .fil36 {fill:url(#id285)}
+    .fil38 {fill:url(#id286)}
+    .fil31 {fill:url(#id287)}
+    .fil56 {fill:url(#id288)}
+    .fil37 {fill:url(#id289)}
+    .fil64 {fill:url(#id290)}
+    .fil29 {fill:url(#id291)}
+    .fil33 {fill:url(#id292)}
+    .fil39 {fill:url(#id293)}
+    .fil5 {fill:url(#id294)}
+    .fil40 {fill:url(#id295)}
+    .fil28 {fill:url(#id296)}
+    .fil55 {fill:url(#id297)}
+    .fil22 {fill:url(#id298)}
+    .fil11 {fill:url(#id299)}
+    .fil20 {fill:url(#id300)}
+    .fil30 {fill:url(#id301)}
+    .fil44 {fill:url(#id302)}
+    .fil24 {fill:url(#id303)}
+    .fil10 {fill:url(#id304)}
+    .fil9 {fill:url(#id305)}
+    .fil17 {fill:url(#id306)}
+    .fil16 {fill:url(#id307)}
+    .fil47 {fill:url(#id308)}
+    .fil25 {fill:url(#id309)}
+    .fil26 {fill:url(#id310)}
+    .fil23 {fill:url(#id311)}
+    .fil35 {fill:url(#id312)}
+    .fil57 {fill:url(#id313)}
+    .fil50 {fill:url(#id314)}
+    .fil51 {fill:url(#id315)}
+    .fil15 {fill:url(#id316)}
+    .fil34 {fill:url(#id317)}
+    .fil45 {fill:url(#id318)}
+    .fil4 {fill:url(#id319)}
+    .fil0 {fill:url(#id320)}
+    .fil54 {fill:url(#id321)}
+    .fil61 {fill:url(#id322)}
+    .fil32 {fill:url(#id323)}
+    .fil7 {fill:url(#id324)}
+    .fil19 {fill:url(#id325)}
+    .fil13 {fill:url(#id326)}
+    .fil66 {fill:url(#id327)}
+    .fil1 {fill:url(#id328)}
+    .fil18 {fill:url(#id329)}
+    .fil53 {fill:url(#id330)}
+    .fil8 {fill:url(#id331)}
+    .fil43 {fill:url(#id332)}
+    .fil46 {fill:url(#id333)}
+    .fil14 {fill:url(#id334)}
+    .fil60 {fill:url(#id335)}
+    .fil65 {fill:url(#id336)}
+   ]]>
+  </style>
+     <clipPath id="id0">
+      <path d="M24468.21 11815.51l-9080.63 -836.42 4033.36 -6427.11 6841.69 -503.35 -1794.42 7766.88z"/>
+     </clipPath>
+        <clipPath id="id1">
+         <path d="M23168.64 6462.3c253.32,-9.18 505.66,-18.37 758.98,-27.05 -128.64,399.56 -256.29,798.61 -383.94,1197.66 -264.21,1.02 -528.41,2.04 -793.61,3.06 139.53,-391.39 279.05,-782.28 418.57,-1173.67z"/>
+        </clipPath>
+          <clipPath id="id2">
+           <path d="M23168.64 6462.3c253.32,-9.18 505.66,-18.37 758.98,-27.05 -128.64,399.56 -256.29,798.61 -383.94,1197.66 -264.21,1.02 -528.41,2.04 -793.61,3.06 139.53,-391.39 279.05,-782.28 418.57,-1173.67z"/>
+          </clipPath>
+          <clipPath id="id3">
+           <path d="M23168.64 6462.3c253.32,-9.18 505.66,-18.37 758.98,-27.05 -128.64,399.56 -256.29,798.61 -383.94,1197.66 -264.21,1.02 -528.41,2.04 -793.61,3.06 139.53,-391.39 279.05,-782.28 418.57,-1173.67z"/>
+          </clipPath>
+           <mask id="id4">
+  <radialGradient id="id5" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id5)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id6">
+         <path d="M23953.35 6434.23c253.32,-9.19 506.64,-18.37 758.98,-27.55 -116.77,407.72 -232.54,815.44 -348.32,1223.17 -264.21,1.02 -528.42,2.04 -792.63,3.06 126.66,-399.56 254.31,-799.12 381.97,-1198.68z"/>
+        </clipPath>
+          <clipPath id="id7">
+           <path d="M23953.35 6434.23c253.32,-9.19 506.64,-18.37 758.98,-27.55 -116.77,407.72 -232.54,815.44 -348.32,1223.17 -264.21,1.02 -528.42,2.04 -792.63,3.06 126.66,-399.56 254.31,-799.12 381.97,-1198.68z"/>
+          </clipPath>
+          <clipPath id="id8">
+           <path d="M23953.35 6434.23c253.32,-9.19 506.64,-18.37 758.98,-27.55 -116.77,407.72 -232.54,815.44 -348.32,1223.17 -264.21,1.02 -528.42,2.04 -792.63,3.06 126.66,-399.56 254.31,-799.12 381.97,-1198.68z"/>
+          </clipPath>
+           <mask id="id9">
+  <radialGradient id="id10" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id10)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id11">
+         <path d="M24739.05 6405.66c252.33,-9.19 505.66,-18.38 758.98,-27.05 -104.9,415.89 -208.8,831.78 -312.7,1247.66 -265.2,1.53 -529.4,2.04 -793.61,3.06 115.77,-407.72 230.56,-815.45 347.33,-1223.68z"/>
+        </clipPath>
+          <clipPath id="id12">
+           <path d="M24739.05 6405.66c252.33,-9.19 505.66,-18.38 758.98,-27.05 -104.9,415.89 -208.8,831.78 -312.7,1247.66 -265.2,1.53 -529.4,2.04 -793.61,3.06 115.77,-407.72 230.56,-815.45 347.33,-1223.68z"/>
+          </clipPath>
+          <clipPath id="id13">
+           <path d="M24739.05 6405.66c252.33,-9.19 505.66,-18.38 758.98,-27.05 -104.9,415.89 -208.8,831.78 -312.7,1247.66 -265.2,1.53 -529.4,2.04 -793.61,3.06 115.77,-407.72 230.56,-815.45 347.33,-1223.68z"/>
+          </clipPath>
+           <mask id="id14">
+  <radialGradient id="id15" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id15)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id16">
+         <path d="M22738.19 7671.18c265.2,-0.51 529.4,-1.53 794.6,-2.04 -128.64,399.56 -255.3,798.6 -382.95,1197.14 -277.07,-7.14 -553.15,-14.8 -829.24,-21.94 138.54,-390.37 278.06,-781.26 417.59,-1173.16z"/>
+        </clipPath>
+          <clipPath id="id17">
+           <path d="M22738.19 7671.18c265.2,-0.51 529.4,-1.53 794.6,-2.04 -128.64,399.56 -255.3,798.6 -382.95,1197.14 -277.07,-7.14 -553.15,-14.8 -829.24,-21.94 138.54,-390.37 278.06,-781.26 417.59,-1173.16z"/>
+          </clipPath>
+          <clipPath id="id18">
+           <path d="M22738.19 7671.18c265.2,-0.51 529.4,-1.53 794.6,-2.04 -128.64,399.56 -255.3,798.6 -382.95,1197.14 -277.07,-7.14 -553.15,-14.8 -829.24,-21.94 138.54,-390.37 278.06,-781.26 417.59,-1173.16z"/>
+          </clipPath>
+           <mask id="id19">
+  <radialGradient id="id20" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id20)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id21">
+         <path d="M22307.74 8880.57c276.08,7.14 553.15,14.8 829.24,22.45 -127.65,399.05 -255.3,798.1 -382.95,1197.15 -287.95,-15.82 -575.91,-31.64 -863.87,-46.95 138.54,-390.37 278.07,-781.77 417.59,-1172.65z"/>
+        </clipPath>
+          <clipPath id="id22">
+           <path d="M22907.93 9619.04c-168.29,22.31 -336.4,34.05 -503.23,34.05 -125.88,0 -247.65,-6.8 -365.37,-19.61 89.29,-250.91 178.85,-502.01 268.41,-752.9 276.08,7.14 553.15,14.8 829.24,22.45l-229.05 716.01z"/>
+          </clipPath>
+          <clipPath id="id23">
+           <path d="M22307.74 8880.57c276.08,7.14 553.15,14.8 829.24,22.45 -127.65,399.05 -255.3,798.1 -382.95,1197.15 -287.95,-15.82 -575.91,-31.64 -863.87,-46.95 138.54,-390.37 278.07,-781.77 417.59,-1172.65z"/>
+          </clipPath>
+           <mask id="id24">
+  <radialGradient id="id25" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id25)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id26">
+         <path d="M21877.29 10088.94c288.95,15.82 576.9,31.64 865.85,47.46 -128.64,399.05 -256.29,798.09 -382.95,1196.63 -299.83,-23.98 -599.66,-47.46 -900.48,-71.44 138.54,-390.88 278.06,-781.77 417.59,-1172.65z"/>
+        </clipPath>
+          <clipPath id="id27">
+          </clipPath>
+          <clipPath id="id28">
+           <path d="M21877.29 10088.94c288.95,15.82 576.9,31.64 865.85,47.46 -128.64,399.05 -256.29,798.09 -382.95,1196.63 -299.83,-23.98 -599.66,-47.46 -900.48,-71.44 138.54,-390.88 278.06,-781.77 417.59,-1172.65z"/>
+          </clipPath>
+           <mask id="id29">
+  <radialGradient id="id30" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id30)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id31">
+         <path d="M23560.5 7669.14c264.21,-1.02 529.41,-1.53 793.62,-2.55 -115.78,407.72 -231.56,815.45 -347.33,1222.15 -276.08,-7.14 -552.17,-14.29 -829.24,-21.94 127.65,-398.53 255.3,-798.09 382.95,-1197.65z"/>
+        </clipPath>
+          <clipPath id="id32">
+           <path d="M23560.5 7669.14c264.21,-1.02 529.41,-1.53 793.62,-2.55 -115.78,407.72 -231.56,815.45 -347.33,1222.15 -276.08,-7.14 -552.17,-14.29 -829.24,-21.94 127.65,-398.53 255.3,-798.09 382.95,-1197.65z"/>
+          </clipPath>
+          <clipPath id="id33">
+           <path d="M23560.5 7669.14c264.21,-1.02 529.41,-1.53 793.62,-2.55 -115.78,407.72 -231.56,815.45 -347.33,1222.15 -276.08,-7.14 -552.17,-14.29 -829.24,-21.94 127.65,-398.53 255.3,-798.09 382.95,-1197.65z"/>
+          </clipPath>
+           <mask id="id34">
+  <radialGradient id="id35" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id35)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id36">
+         <path d="M23165.67 8903.54c277.07,7.65 553.15,15.31 830.23,22.96 -115.78,407.21 -231.56,814.94 -347.33,1222.15 -287.96,-15.82 -575.92,-31.13 -864.86,-46.95 127.65,-399.05 255.31,-798.61 381.97,-1198.16z"/>
+        </clipPath>
+          <clipPath id="id37">
+           <path d="M23867.41 9378.6c-305,112.03 -616.72,192.46 -928.1,236.25 75.66,-237.03 151.19,-474.17 226.36,-711.31 277.07,7.65 553.15,15.31 830.23,22.96 -42.83,150.64 -85.66,301.36 -128.49,452.1z"/>
+          </clipPath>
+          <clipPath id="id38">
+           <path d="M23165.67 8903.54c277.07,7.65 553.15,15.31 830.23,22.96 -115.78,407.21 -231.56,814.94 -347.33,1222.15 -287.96,-15.82 -575.92,-31.13 -864.86,-46.95 127.65,-399.05 255.31,-798.61 381.97,-1198.16z"/>
+          </clipPath>
+           <mask id="id39">
+  <radialGradient id="id40" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id40)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id41">
+         <path d="M22772.82 10137.93c288.95,15.82 576.91,31.64 865.85,47.46 -116.76,407.72 -232.54,814.94 -347.33,1222.15 -299.83,-23.99 -600.65,-47.97 -900.48,-71.95 126.66,-399.05 254.31,-798.1 381.96,-1197.66z"/>
+        </clipPath>
+          <clipPath id="id42">
+          </clipPath>
+          <clipPath id="id43">
+           <path d="M22772.82 10137.93c288.95,15.82 576.91,31.64 865.85,47.46 -116.76,407.72 -232.54,814.94 -347.33,1222.15 -299.83,-23.99 -600.65,-47.97 -900.48,-71.95 126.66,-399.05 254.31,-798.1 381.96,-1197.66z"/>
+          </clipPath>
+           <mask id="id44">
+  <radialGradient id="id45" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id45)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id46">
+         <path d="M24381.82 7666.59c264.21,-1.02 529.4,-2.04 794.6,-2.55 -103.9,415.89 -207.8,831.78 -311.7,1247.15 -277.07,-7.14 -553.16,-14.29 -829.24,-21.43 114.79,-407.21 230.56,-815.44 346.34,-1223.17z"/>
+        </clipPath>
+          <clipPath id="id47">
+           <path d="M24872.38 8880.57c-15.73,9.95 -31.52,19.81 -47.34,29.6 -263.75,-6.8 -526.66,-13.61 -789.56,-20.41 114.79,-407.21 230.56,-815.44 346.34,-1223.17 264.21,-1.02 529.4,-2.04 794.6,-2.55 -101.35,405.67 -202.69,811.34 -304.04,1216.53z"/>
+          </clipPath>
+          <clipPath id="id48">
+           <path d="M24381.82 7666.59c264.21,-1.02 529.4,-2.04 794.6,-2.55 -103.9,415.89 -207.8,831.78 -311.7,1247.15 -277.07,-7.14 -553.16,-14.29 -829.24,-21.43 114.79,-407.21 230.56,-815.44 346.34,-1223.17z"/>
+          </clipPath>
+           <mask id="id49">
+  <radialGradient id="id50" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id50)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id51">
+         <path d="M24024.6 8927.01c276.08,7.66 553.15,15.31 830.22,22.45 -103.9,415.88 -207.8,831.78 -311.71,1247.15 -288.95,-15.31 -576.91,-31.13 -864.86,-46.43 115.77,-407.21 230.56,-815.44 346.34,-1223.17z"/>
+        </clipPath>
+          <clipPath id="id52">
+           <path d="M24764.35 8947.11c-277.08,166.57 -567.32,307.97 -864.24,419.44 41.43,-146.53 82.89,-293.07 124.48,-439.54 246.03,6.82 492.85,13.64 739.76,20.1z"/>
+          </clipPath>
+          <clipPath id="id53">
+           <path d="M24024.6 8927.01c276.08,7.66 553.15,15.31 830.22,22.45 -103.9,415.88 -207.8,831.78 -311.71,1247.15 -288.95,-15.31 -576.91,-31.13 -864.86,-46.43 115.77,-407.21 230.56,-815.44 346.34,-1223.17z"/>
+          </clipPath>
+           <mask id="id54">
+  <radialGradient id="id55" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id55)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id56">
+         <path d="M23668.36 10187.43c287.95,15.31 576.9,31.13 865.85,46.95 -104.89,415.88 -208.79,831.78 -311.71,1247.15 -300.82,-23.47 -600.65,-47.45 -900.48,-71.44 114.79,-407.21 229.57,-814.94 346.34,-1222.66z"/>
+        </clipPath>
+          <clipPath id="id57">
+          </clipPath>
+          <clipPath id="id58">
+           <path d="M23668.36 10187.43c287.95,15.31 576.9,31.13 865.85,46.95 -104.89,415.88 -208.79,831.78 -311.71,1247.15 -300.82,-23.47 -600.65,-47.45 -900.48,-71.44 114.79,-407.21 229.57,-814.94 346.34,-1222.66z"/>
+          </clipPath>
+           <mask id="id59">
+  <radialGradient id="id60" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id60)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id61">
+         <path d="M20698.74 6551.6c253.32,-9.19 506.64,-18.37 758.98,-27.55 -165.25,373.02 -330.51,746.05 -495.76,1119.07 -264.21,1.02 -528.41,2.04 -793.61,3.06 177.13,-364.86 354.26,-729.72 530.39,-1094.58z"/>
+        </clipPath>
+          <clipPath id="id62">
+           <path d="M20698.74 6551.6c253.32,-9.19 506.64,-18.37 758.98,-27.55 -165.25,373.02 -330.51,746.05 -495.76,1119.07 -264.21,1.02 -528.41,2.04 -793.61,3.06 177.13,-364.86 354.26,-729.72 530.39,-1094.58z"/>
+          </clipPath>
+          <clipPath id="id63">
+           <path d="M20698.74 6551.6c253.32,-9.19 506.64,-18.37 758.98,-27.55 -165.25,373.02 -330.51,746.05 -495.76,1119.07 -264.21,1.02 -528.41,2.04 -793.61,3.06 177.13,-364.86 354.26,-729.72 530.39,-1094.58z"/>
+          </clipPath>
+           <mask id="id64">
+  <radialGradient id="id65" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id65)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id66">
+         <path d="M21484.44 6523.03c251.35,-8.68 504.67,-17.86 757.99,-27.05 -154.37,381.7 -306.76,762.89 -460.14,1144.07 -265.2,1.03 -529.41,2.04 -792.63,2.55 165.26,-373.02 329.52,-746.05 494.77,-1119.58z"/>
+        </clipPath>
+          <clipPath id="id67">
+           <path d="M21484.44 6523.03c251.35,-8.68 504.67,-17.86 757.99,-27.05 -154.37,381.7 -306.76,762.89 -460.14,1144.07 -265.2,1.03 -529.41,2.04 -792.63,2.55 165.26,-373.02 329.52,-746.05 494.77,-1119.58z"/>
+          </clipPath>
+          <clipPath id="id68">
+           <path d="M21484.44 6523.03c251.35,-8.68 504.67,-17.86 757.99,-27.05 -154.37,381.7 -306.76,762.89 -460.14,1144.07 -265.2,1.03 -529.41,2.04 -792.63,2.55 165.26,-373.02 329.52,-746.05 494.77,-1119.58z"/>
+          </clipPath>
+           <mask id="id69">
+  <radialGradient id="id70" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id70)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id71">
+         <path d="M22268.16 6494.96c253.32,-9.18 505.66,-18.37 758.98,-27.56 -141.51,389.86 -283.01,779.22 -424.51,1169.08 -264.21,1.03 -529.4,2.04 -793.61,3.57 153.38,-381.7 305.77,-763.39 459.14,-1145.09z"/>
+        </clipPath>
+          <clipPath id="id72">
+           <path d="M22268.16 6494.96c253.32,-9.18 505.66,-18.37 758.98,-27.56 -141.51,389.86 -283.01,779.22 -424.51,1169.08 -264.21,1.03 -529.4,2.04 -793.61,3.57 153.38,-381.7 305.77,-763.39 459.14,-1145.09z"/>
+          </clipPath>
+          <clipPath id="id73">
+           <path d="M22268.16 6494.96c253.32,-9.18 505.66,-18.37 758.98,-27.56 -141.51,389.86 -283.01,779.22 -424.51,1169.08 -264.21,1.03 -529.4,2.04 -793.61,3.57 153.38,-381.7 305.77,-763.39 459.14,-1145.09z"/>
+          </clipPath>
+           <mask id="id74">
+  <radialGradient id="id75" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id75)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id76">
+         <path d="M20153.5 7679.35c264.21,-1.02 529.41,-1.53 794.6,-2.55 -166.24,373.53 -331.5,746.05 -496.75,1118.56 -276.08,-7.65 -552.17,-14.8 -828.25,-21.94 176.14,-364.35 352.27,-728.7 530.39,-1094.07z"/>
+        </clipPath>
+          <clipPath id="id77">
+           <path d="M20418.25 8794.44c-191.73,-248.52 -322.75,-542.02 -384.78,-868.46 39.92,-82.17 79.93,-164.38 120.03,-246.64 264.21,-1.02 529.41,-1.53 794.6,-2.55 -166.24,373.53 -331.5,746.05 -496.75,1118.56l-33.1 -0.91z"/>
+          </clipPath>
+          <clipPath id="id78">
+           <path d="M20153.5 7679.35c264.21,-1.02 529.41,-1.53 794.6,-2.55 -166.24,373.53 -331.5,746.05 -496.75,1118.56 -276.08,-7.65 -552.17,-14.8 -828.25,-21.94 176.14,-364.35 352.27,-728.7 530.39,-1094.07z"/>
+          </clipPath>
+           <mask id="id79">
+  <radialGradient id="id80" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id80)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id81">
+         <path d="M19606.29 8807.09c277.07,7.14 553.15,14.8 830.22,22.45 -165.25,373.02 -330.51,745.54 -495.76,1118.04 -287.96,-15.81 -575.92,-31.13 -863.87,-46.94 176.13,-363.84 353.27,-728.7 529.4,-1093.56z"/>
+        </clipPath>
+          <clipPath id="id82">
+          </clipPath>
+          <clipPath id="id83">
+           <path d="M19606.29 8807.09c277.07,7.14 553.15,14.8 830.22,22.45 -165.25,373.02 -330.51,745.54 -495.76,1118.04 -287.96,-15.81 -575.92,-31.13 -863.87,-46.94 176.13,-363.84 353.27,-728.7 529.4,-1093.56z"/>
+          </clipPath>
+           <mask id="id84">
+  <radialGradient id="id85" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id85)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id86">
+         <path d="M19060.06 9934.32c288.95,15.82 576.9,31.13 865.85,47.46 -165.25,372.51 -330.51,745.54 -494.77,1117.54 -299.83,-23.99 -599.66,-47.97 -900.48,-71.45 176.14,-364.35 353.27,-729.21 529.41,-1093.56z"/>
+        </clipPath>
+          <clipPath id="id87">
+          </clipPath>
+          <clipPath id="id88">
+           <path d="M19060.06 9934.32c288.95,15.82 576.9,31.13 865.85,47.46 -165.25,372.51 -330.51,745.54 -494.77,1117.54 -299.83,-23.99 -599.66,-47.97 -900.48,-71.45 176.14,-364.35 353.27,-729.21 529.41,-1093.56z"/>
+          </clipPath>
+           <mask id="id89">
+  <radialGradient id="id90" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id90)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id91">
+         <path d="M20974.83 7676.8c264.21,-0.51 529.4,-1.53 793.61,-2.04 -154.37,381.19 -306.76,762.38 -460.14,1143.05 -276.08,-7.14 -552.17,-14.29 -828.25,-21.94 164.27,-372.51 329.52,-745.53 494.77,-1119.07z"/>
+        </clipPath>
+          <clipPath id="id92">
+           <path d="M20974.83 7676.8c264.21,-0.51 529.4,-1.53 793.61,-2.04 -154.37,381.19 -306.76,762.38 -460.14,1143.05 -276.08,-7.14 -552.17,-14.29 -828.25,-21.94 164.27,-372.51 329.52,-745.53 494.77,-1119.07z"/>
+          </clipPath>
+          <clipPath id="id93">
+           <path d="M20974.83 7676.8c264.21,-0.51 529.4,-1.53 793.61,-2.04 -154.37,381.19 -306.76,762.38 -460.14,1143.05 -276.08,-7.14 -552.17,-14.29 -828.25,-21.94 164.27,-372.51 329.52,-745.53 494.77,-1119.07z"/>
+          </clipPath>
+           <mask id="id94">
+  <radialGradient id="id95" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id95)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id96">
+         <path d="M20465.21 8830.06c275.1,7.65 552.17,15.31 829.24,22.96 -153.38,381.19 -306.76,762.38 -460.14,1143.06 -287.96,-15.82 -575.92,-31.13 -863.87,-46.95 165.25,-372.52 329.52,-745.54 494.77,-1119.07z"/>
+        </clipPath>
+          <clipPath id="id97">
+           <path d="M21092.36 9355.2c-251.12,-132.16 -464.04,-304.69 -633.76,-510.21l6.61 -14.93c275.1,7.65 552.17,15.31 829.24,22.96l-202.08 502.18z"/>
+          </clipPath>
+          <clipPath id="id98">
+           <path d="M20465.21 8830.06c275.1,7.65 552.17,15.31 829.24,22.96 -153.38,381.19 -306.76,762.38 -460.14,1143.06 -287.96,-15.82 -575.92,-31.13 -863.87,-46.95 165.25,-372.52 329.52,-745.54 494.77,-1119.07z"/>
+          </clipPath>
+           <mask id="id99">
+  <radialGradient id="id100" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id100)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id101">
+         <path d="M19955.6 9983.31c287.96,15.82 575.91,31.64 864.86,47.46 -153.38,381.19 -306.76,762.38 -459.15,1143.06 -299.83,-23.98 -599.66,-47.97 -899.49,-71.95 164.26,-372.51 328.53,-745.54 493.78,-1118.56z"/>
+        </clipPath>
+          <clipPath id="id102">
+          </clipPath>
+          <clipPath id="id103">
+           <path d="M19955.6 9983.31c287.96,15.82 575.91,31.64 864.86,47.46 -153.38,381.19 -306.76,762.38 -459.15,1143.06 -299.83,-23.98 -599.66,-47.97 -899.49,-71.95 164.26,-372.51 328.53,-745.54 493.78,-1118.56z"/>
+          </clipPath>
+           <mask id="id104">
+  <radialGradient id="id105" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id105)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id106">
+         <path d="M21796.15 7674.24c264.21,-0.51 529.41,-1.53 793.61,-2.55 -141.51,389.86 -283.01,779.73 -424.51,1168.57 -276.08,-7.14 -552.17,-14.29 -828.25,-21.94 152.39,-380.68 305.77,-762.37 459.15,-1144.07z"/>
+        </clipPath>
+          <clipPath id="id107">
+           <path d="M21796.15 7674.24c264.21,-0.51 529.41,-1.53 793.61,-2.55 -141.51,389.86 -283.01,779.73 -424.51,1168.57 -276.08,-7.14 -552.17,-14.29 -828.25,-21.94 152.39,-380.68 305.77,-762.37 459.15,-1144.07z"/>
+          </clipPath>
+          <clipPath id="id108">
+           <path d="M21796.15 7674.24c264.21,-0.51 529.41,-1.53 793.61,-2.55 -141.51,389.86 -283.01,779.73 -424.51,1168.57 -276.08,-7.14 -552.17,-14.29 -828.25,-21.94 152.39,-380.68 305.77,-762.37 459.15,-1144.07z"/>
+          </clipPath>
+           <mask id="id109">
+  <radialGradient id="id110" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id110)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id111">
+         <path d="M21322.16 8853.53c277.07,7.65 554.14,15.31 830.22,22.45 -141.51,389.86 -283.01,779.22 -423.53,1168.57 -288.95,-15.81 -576.9,-31.13 -864.86,-46.95 152.39,-381.19 305.77,-762.38 458.16,-1144.07z"/>
+        </clipPath>
+          <clipPath id="id112">
+           <path d="M21885.02 9612.79c-284.21,-45.6 -541.73,-128.94 -768.73,-244.95 68.7,-171.37 137.38,-342.79 205.86,-514.31 277.07,7.65 554.14,15.31 830.22,22.45 -89.2,245.76 -178.4,491.33 -267.36,736.81z"/>
+          </clipPath>
+          <clipPath id="id113">
+           <path d="M21322.16 8853.53c277.07,7.65 554.14,15.31 830.22,22.45 -141.51,389.86 -283.01,779.22 -423.53,1168.57 -288.95,-15.81 -576.9,-31.13 -864.86,-46.95 152.39,-381.19 305.77,-762.38 458.16,-1144.07z"/>
+          </clipPath>
+           <mask id="id114">
+  <radialGradient id="id115" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id115)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id116">
+         <path d="M20850.14 10032.3c288.95,15.82 576.91,31.64 865.85,47.46 -142.5,389.35 -283.01,779.21 -423.52,1168.06 -300.82,-23.98 -600.65,-47.97 -900.48,-71.44 152.39,-381.19 304.78,-762.38 458.15,-1144.07z"/>
+        </clipPath>
+          <clipPath id="id117">
+          </clipPath>
+          <clipPath id="id118">
+           <path d="M20850.14 10032.3c288.95,15.82 576.91,31.64 865.85,47.46 -142.5,389.35 -283.01,779.21 -423.52,1168.06 -300.82,-23.98 -600.65,-47.97 -900.48,-71.44 152.39,-381.19 304.78,-762.38 458.15,-1144.07z"/>
+          </clipPath>
+           <mask id="id119">
+  <radialGradient id="id120" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id120)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id121">
+         <path d="M18229.83 6640.9c251.35,-9.19 504.67,-18.38 757.99,-27.56 -202.86,347 -404.72,693.49 -608.57,1039.98 -264.21,1.02 -528.41,2.04 -791.63,3.06 214.73,-338.32 428.47,-676.65 642.21,-1015.48z"/>
+        </clipPath>
+          <clipPath id="id122">
+          </clipPath>
+          <clipPath id="id123">
+           <path d="M18229.83 6640.9c251.35,-9.19 504.67,-18.38 757.99,-27.56 -202.86,347 -404.72,693.49 -608.57,1039.98 -264.21,1.02 -528.41,2.04 -791.63,3.06 214.73,-338.32 428.47,-676.65 642.21,-1015.48z"/>
+          </clipPath>
+           <mask id="id124">
+  <radialGradient id="id125" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id125)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id126">
+         <path d="M19013.55 6612.32c253.33,-9.19 505.66,-18.37 758.98,-27.55 -190.98,355.16 -380.98,710.33 -571.96,1064.98 -265.2,1.03 -529.41,2.55 -793.62,3.57 202.86,-347 404.72,-694 606.59,-1040.99z"/>
+        </clipPath>
+          <clipPath id="id127">
+          </clipPath>
+          <clipPath id="id128">
+           <path d="M19013.55 6612.32c253.33,-9.19 505.66,-18.37 758.98,-27.55 -190.98,355.16 -380.98,710.33 -571.96,1064.98 -265.2,1.03 -529.41,2.55 -793.62,3.57 202.86,-347 404.72,-694 606.59,-1040.99z"/>
+          </clipPath>
+           <mask id="id129">
+  <radialGradient id="id130" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id130)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id131">
+         <path d="M19798.26 6584.26c253.32,-9.19 505.66,-18.37 758.98,-27.55 -179.11,363.32 -357.22,726.65 -536.33,1089.98 -264.21,1.02 -529.4,2.04 -793.61,3.57 190.98,-355.16 380.97,-710.33 570.96,-1066z"/>
+        </clipPath>
+          <clipPath id="id132">
+           <path d="M19998.04 7646.78c-22.32,-334.1 22.81,-696.09 142.98,-1074.96l416.21 -15.11c-179.11,363.32 -357.22,726.65 -536.33,1089.98l-22.87 0.09z"/>
+          </clipPath>
+          <clipPath id="id133">
+           <path d="M19798.26 6584.26c253.32,-9.19 505.66,-18.37 758.98,-27.55 -179.11,363.32 -357.22,726.65 -536.33,1089.98 -264.21,1.02 -529.4,2.04 -793.61,3.57 190.98,-355.16 380.97,-710.33 570.96,-1066z"/>
+          </clipPath>
+           <mask id="id134">
+  <radialGradient id="id135" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id135)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id136">
+         <path d="M17568.82 7687c263.22,-0.51 528.41,-1.53 792.62,-2.04 -203.84,346.49 -405.71,692.98 -608.56,1038.96 -276.09,-7.14 -552.17,-14.29 -827.26,-21.94 213.74,-337.82 427.48,-676.14 643.2,-1014.97z"/>
+        </clipPath>
+          <clipPath id="id137">
+          </clipPath>
+          <clipPath id="id138">
+           <path d="M17568.82 7687c263.22,-0.51 528.41,-1.53 792.62,-2.04 -203.84,346.49 -405.71,692.98 -608.56,1038.96 -276.09,-7.14 -552.17,-14.29 -827.26,-21.94 213.74,-337.82 427.48,-676.14 643.2,-1014.97z"/>
+          </clipPath>
+           <mask id="id139">
+  <radialGradient id="id140" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id140)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id141">
+         <path d="M16905.82 8733.1c275.1,7.65 552.17,15.31 828.25,22.96 -201.87,346.49 -404.72,692.97 -607.58,1038.95 -287.96,-15.31 -575.92,-31.13 -862.88,-46.95 213.74,-337.81 428.48,-676.14 642.21,-1014.97z"/>
+        </clipPath>
+          <clipPath id="id142">
+          </clipPath>
+          <clipPath id="id143">
+           <path d="M16905.82 8733.1c275.1,7.65 552.17,15.31 828.25,22.96 -201.87,346.49 -404.72,692.97 -607.58,1038.95 -287.96,-15.31 -575.92,-31.13 -862.88,-46.95 213.74,-337.81 428.48,-676.14 642.21,-1014.97z"/>
+          </clipPath>
+           <mask id="id144">
+  <radialGradient id="id145" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id145)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id146">
+         <path d="M16243.82 9779.2c286.97,15.81 575.91,31.64 863.87,47.45 -201.87,346.49 -404.72,692.97 -606.59,1038.95 -299.83,-23.98 -599.66,-47.97 -898.5,-71.95 213.74,-337.81 427.48,-676.14 641.22,-1014.46z"/>
+        </clipPath>
+          <clipPath id="id147">
+          </clipPath>
+          <clipPath id="id148">
+           <path d="M16243.82 9779.2c286.97,15.81 575.91,31.64 863.87,47.45 -201.87,346.49 -404.72,692.97 -606.59,1038.95 -299.83,-23.98 -599.66,-47.97 -898.5,-71.95 213.74,-337.81 427.48,-676.14 641.22,-1014.46z"/>
+          </clipPath>
+           <mask id="id149">
+  <radialGradient id="id150" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id150)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id151">
+         <path d="M18389.15 7684.45c265.2,-0.51 529.41,-1.53 794.61,-2.55 -191.97,355.67 -382.95,710.33 -572.95,1064.98 -276.08,-7.65 -553.15,-14.8 -829.24,-21.94 201.87,-346.49 403.74,-692.97 607.58,-1040.49z"/>
+        </clipPath>
+          <clipPath id="id152">
+          </clipPath>
+          <clipPath id="id153">
+           <path d="M18389.15 7684.45c265.2,-0.51 529.41,-1.53 794.61,-2.55 -191.97,355.67 -382.95,710.33 -572.95,1064.98 -276.08,-7.65 -553.15,-14.8 -829.24,-21.94 201.87,-346.49 403.74,-692.97 607.58,-1040.49z"/>
+          </clipPath>
+           <mask id="id154">
+  <radialGradient id="id155" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id155)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id156">
+         <path d="M17762.77 8756.57c277.07,7.65 553.15,15.31 830.22,22.97 -190.98,355.16 -381.96,709.81 -571.96,1063.96 -287.96,-15.31 -576.9,-31.13 -864.86,-46.95 201.87,-345.98 404.72,-692.46 606.59,-1039.98z"/>
+        </clipPath>
+          <clipPath id="id157">
+          </clipPath>
+          <clipPath id="id158">
+           <path d="M17762.77 8756.57c277.07,7.65 553.15,15.31 830.22,22.97 -190.98,355.16 -381.96,709.81 -571.96,1063.96 -287.96,-15.31 -576.9,-31.13 -864.86,-46.95 201.87,-345.98 404.72,-692.46 606.59,-1039.98z"/>
+          </clipPath>
+           <mask id="id159">
+  <radialGradient id="id160" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id160)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id161">
+         <path d="M17137.38 9828.7c288.95,15.31 577.89,31.64 865.85,47.45 -189.99,354.66 -380.97,709.31 -570.97,1063.96 -299.83,-23.99 -599.66,-47.97 -900.48,-71.95 201.87,-345.98 403.73,-692.98 605.6,-1039.47z"/>
+        </clipPath>
+          <clipPath id="id162">
+          </clipPath>
+          <clipPath id="id163">
+           <path d="M17137.38 9828.7c288.95,15.31 577.89,31.64 865.85,47.45 -189.99,354.66 -380.97,709.31 -570.97,1063.96 -299.83,-23.99 -599.66,-47.97 -900.48,-71.95 201.87,-345.98 403.73,-692.98 605.6,-1039.47z"/>
+          </clipPath>
+           <mask id="id164">
+  <radialGradient id="id165" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id165)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id166">
+         <path d="M19210.47 7682.41c265.2,-1.02 529.4,-2.04 794.6,-2.55 -180.1,363.33 -358.21,726.66 -537.32,1089.47 -276.08,-7.14 -552.17,-14.8 -828.25,-21.94 189.99,-354.65 379.98,-709.81 570.97,-1064.98z"/>
+        </clipPath>
+          <clipPath id="id167">
+           <path d="M20001.02 7688.03c-0.23,-2.7 -0.37,-5.45 -0.59,-8.16l4.64 -0.01 -4.05 8.17z"/>
+          </clipPath>
+          <clipPath id="id168">
+           <path d="M19210.47 7682.41c265.2,-1.02 529.4,-2.04 794.6,-2.55 -180.1,363.33 -358.21,726.66 -537.32,1089.47 -276.08,-7.14 -552.17,-14.8 -828.25,-21.94 189.99,-354.65 379.98,-709.81 570.97,-1064.98z"/>
+          </clipPath>
+           <mask id="id169">
+  <radialGradient id="id170" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id170)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id171">
+         <path d="M18621.69 8780.05c276.08,7.65 553.15,15.31 829.24,22.45 -178.12,363.84 -357.22,726.65 -536.33,1089.47 -287.95,-15.82 -575.91,-31.13 -863.87,-46.95 189.99,-354.65 380.97,-709.31 570.97,-1064.98z"/>
+        </clipPath>
+          <clipPath id="id172">
+          </clipPath>
+          <clipPath id="id173">
+           <path d="M18621.69 8780.05c276.08,7.65 553.15,15.31 829.24,22.45 -178.12,363.84 -357.22,726.65 -536.33,1089.47 -287.95,-15.82 -575.91,-31.13 -863.87,-46.95 189.99,-354.65 380.97,-709.31 570.97,-1064.98z"/>
+          </clipPath>
+           <mask id="id174">
+  <radialGradient id="id175" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id175)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id176">
+         <path d="M18032.91 9877.69c288.95,15.81 576.91,31.64 865.85,47.45 -179.1,363.33 -357.22,726.66 -535.34,1088.96 -300.82,-23.98 -600.65,-47.96 -900.48,-71.44 189.99,-354.65 379.98,-709.81 569.97,-1064.98z"/>
+        </clipPath>
+          <clipPath id="id177">
+          </clipPath>
+          <clipPath id="id178">
+           <path d="M18032.91 9877.69c288.95,15.81 576.91,31.64 865.85,47.45 -179.1,363.33 -357.22,726.66 -535.34,1088.96 -300.82,-23.98 -600.65,-47.96 -900.48,-71.44 189.99,-354.65 379.98,-709.81 569.97,-1064.98z"/>
+          </clipPath>
+           <mask id="id179">
+  <radialGradient id="id180" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id180)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id181">
+         <path d="M24024.84 4287.17c227.7,-15.53 454.63,-31.07 681.56,-46.61 -55.18,164.57 -110.36,329.14 -165.53,493.24 -55.18,164.1 -111.13,328.68 -165.53,493.01 -240.14,13.42 -479.5,26.85 -718.86,40.5 60.62,-163.16 122.79,-326.79 184.18,-489.95 61.39,-163.16 122.79,-326.79 184.18,-490.19z"/>
+        </clipPath>
+          <clipPath id="id182">
+           <path d="M24024.84 4287.17c227.7,-15.53 454.63,-31.07 681.56,-46.61 -55.18,164.57 -110.36,329.14 -165.53,493.24 -55.18,164.1 -111.13,328.68 -165.53,493.01 -240.14,13.42 -479.5,26.85 -718.86,40.5 60.62,-163.16 122.79,-326.79 184.18,-489.95 61.39,-163.16 122.79,-326.79 184.18,-490.19z"/>
+          </clipPath>
+          <clipPath id="id183">
+           <path d="M24024.84 4287.17c227.7,-15.53 454.63,-31.07 681.56,-46.61 -55.18,164.57 -110.36,329.14 -165.53,493.24 -55.18,164.1 -111.13,328.68 -165.53,493.01 -240.14,13.42 -479.5,26.85 -718.86,40.5 60.62,-163.16 122.79,-326.79 184.18,-489.95 61.39,-163.16 122.79,-326.79 184.18,-490.19z"/>
+          </clipPath>
+           <mask id="id184">
+  <radialGradient id="id185" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id185)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id186">
+         <path d="M24730.49 4238.91c226.93,-15.54 453.85,-31.08 680.78,-46.62 -48.96,165.51 -97.12,331.28 -146.11,496.54 -48.93,165.06 -97.93,330.79 -146.1,496.07 -240.13,13.41 -479.5,27.08 -718.85,40.49 54.39,-164.33 109.6,-328.89 164.75,-493 55.2,-164.32 109.58,-328.68 165.53,-493.48z"/>
+        </clipPath>
+          <clipPath id="id187">
+           <path d="M24730.49 4238.91c226.93,-15.54 453.85,-31.08 680.78,-46.62 -48.96,165.51 -97.12,331.28 -146.11,496.54 -48.93,165.06 -97.93,330.79 -146.1,496.07 -240.13,13.41 -479.5,27.08 -718.85,40.49 54.39,-164.33 109.6,-328.89 164.75,-493 55.2,-164.32 109.58,-328.68 165.53,-493.48z"/>
+          </clipPath>
+          <clipPath id="id188">
+           <path d="M24730.49 4238.91c226.93,-15.54 453.85,-31.08 680.78,-46.62 -48.96,165.51 -97.12,331.28 -146.11,496.54 -48.93,165.06 -97.93,330.79 -146.1,496.07 -240.13,13.41 -479.5,27.08 -718.85,40.49 54.39,-164.33 109.6,-328.89 164.75,-493 55.2,-164.32 109.58,-328.68 165.53,-493.48z"/>
+          </clipPath>
+           <mask id="id189">
+  <radialGradient id="id190" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id190)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id191">
+         <path d="M25435.36 4190.64c226.93,-15.54 453.85,-31.08 681.56,-46.62 -42.75,166.7 -85.08,333.29 -127.46,499.6 -42.32,166.12 -84.7,333.15 -126.67,499.37 -240.13,13.65 -479.5,27.08 -718.85,40.5 48.19,-165.27 96.79,-331.14 145.33,-496.3 48.59,-165.38 97.14,-331.03 146.1,-496.54z"/>
+        </clipPath>
+          <clipPath id="id192">
+           <path d="M25435.36 4190.64c226.93,-15.54 453.85,-31.08 681.56,-46.62 -42.75,166.7 -85.08,333.29 -127.46,499.6 -42.32,166.12 -84.7,333.15 -126.67,499.37 -240.13,13.65 -479.5,27.08 -718.85,40.5 48.19,-165.27 96.79,-331.14 145.33,-496.3 48.59,-165.38 97.14,-331.03 146.1,-496.54z"/>
+          </clipPath>
+          <clipPath id="id193">
+           <path d="M25435.36 4190.64c226.93,-15.54 453.85,-31.08 681.56,-46.62 -42.75,166.7 -85.08,333.29 -127.46,499.6 -42.32,166.12 -84.7,333.15 -126.67,499.37 -240.13,13.65 -479.5,27.08 -718.85,40.5 48.19,-165.27 96.79,-331.14 145.33,-496.3 48.59,-165.38 97.14,-331.03 146.1,-496.54z"/>
+          </clipPath>
+           <mask id="id194">
+  <radialGradient id="id195" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id195)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id196">
+         <path d="M23644.82 5297.2c240.14,-13.41 480.27,-26.83 720.41,-40.26 -55.18,164.34 -110.4,329.16 -165.53,493.24 -55.22,164.35 -110.36,328.44 -165.53,492.54 -252.57,11.3 -505.14,22.61 -757.7,34.14 61.39,-163.16 122.8,-326.32 184.18,-489.48 61.39,-163.16 122.79,-326.79 184.18,-490.19z"/>
+        </clipPath>
+          <clipPath id="id197">
+           <path d="M23644.82 5297.2c240.14,-13.41 480.27,-26.83 720.41,-40.26 -55.18,164.34 -110.4,329.16 -165.53,493.24 -55.22,164.35 -110.36,328.44 -165.53,492.54 -252.57,11.3 -505.14,22.61 -757.7,34.14 61.39,-163.16 122.8,-326.32 184.18,-489.48 61.39,-163.16 122.79,-326.79 184.18,-490.19z"/>
+          </clipPath>
+          <clipPath id="id198">
+           <path d="M23644.82 5297.2c240.14,-13.41 480.27,-26.83 720.41,-40.26 -55.18,164.34 -110.4,329.16 -165.53,493.24 -55.22,164.35 -110.36,328.44 -165.53,492.54 -252.57,11.3 -505.14,22.61 -757.7,34.14 61.39,-163.16 122.8,-326.32 184.18,-489.48 61.39,-163.16 122.79,-326.79 184.18,-490.19z"/>
+          </clipPath>
+           <mask id="id199">
+  <radialGradient id="id200" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id200)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id201">
+         <path d="M24390.1 5255.53c239.36,-13.41 479.5,-26.83 719.64,-40.26 -48.19,165.52 -97.57,331.14 -146.11,496.31 -48.6,165.38 -97.15,330.8 -146.1,495.84 -252.58,11.54 -505.15,22.83 -757.72,34.13 55.18,-164.1 109.55,-328.46 164.76,-492.77 55.14,-164.11 110.35,-328.91 165.52,-493.25z"/>
+        </clipPath>
+          <clipPath id="id202">
+           <path d="M24390.1 5255.53c239.36,-13.41 479.5,-26.83 719.64,-40.26 -48.19,165.52 -97.57,331.14 -146.11,496.31 -48.6,165.38 -97.15,330.8 -146.1,495.84 -252.58,11.54 -505.15,22.83 -757.72,34.13 55.18,-164.1 109.55,-328.46 164.76,-492.77 55.14,-164.11 110.35,-328.91 165.52,-493.25z"/>
+          </clipPath>
+          <clipPath id="id203">
+           <path d="M24390.1 5255.53c239.36,-13.41 479.5,-26.83 719.64,-40.26 -48.19,165.52 -97.57,331.14 -146.11,496.31 -48.6,165.38 -97.15,330.8 -146.1,495.84 -252.58,11.54 -505.15,22.83 -757.72,34.13 55.18,-164.1 109.55,-328.46 164.76,-492.77 55.14,-164.11 110.35,-328.91 165.52,-493.25z"/>
+          </clipPath>
+           <mask id="id204">
+  <radialGradient id="id205" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id205)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id206">
+         <path d="M25134.6 5213.86c240.14,-13.41 480.27,-26.83 720.41,-40.26 -41.97,166.46 -84.32,333.25 -126.67,499.61 -42.35,166.31 -84.7,332.66 -126.67,498.89 -252.57,11.54 -505.15,22.84 -757.72,34.13 48.18,-165.27 96.73,-330.46 145.32,-495.83 48.54,-165.16 97.15,-331.03 145.33,-496.54z"/>
+        </clipPath>
+          <clipPath id="id207">
+           <path d="M25134.6 5213.86c240.14,-13.41 480.27,-26.83 720.41,-40.26 -41.97,166.46 -84.32,333.25 -126.67,499.61 -42.35,166.31 -84.7,332.66 -126.67,498.89 -252.57,11.54 -505.15,22.84 -757.72,34.13 48.18,-165.27 96.73,-330.46 145.32,-495.83 48.54,-165.16 97.15,-331.03 145.33,-496.54z"/>
+          </clipPath>
+          <clipPath id="id208">
+           <path d="M25134.6 5213.86c240.14,-13.41 480.27,-26.83 720.41,-40.26 -41.97,166.46 -84.32,333.25 -126.67,499.61 -42.35,166.31 -84.7,332.66 -126.67,498.89 -252.57,11.54 -505.15,22.84 -757.72,34.13 48.18,-165.27 96.73,-330.46 145.32,-495.83 48.54,-165.16 97.15,-331.03 145.33,-496.54z"/>
+          </clipPath>
+           <mask id="id209">
+  <radialGradient id="id210" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id210)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id211">
+         <path d="M21806.88 4439.27c227.7,-15.54 454.63,-31.08 681.55,-46.62 -75.38,161.04 -150.76,322.33 -226.14,483.12 -75.38,160.81 -151.55,322.08 -226.93,482.88 -239.36,13.42 -479.5,26.84 -718.85,40.27 81.59,-159.63 163.98,-319.73 245.57,-479.59 81.6,-159.85 163.19,-319.97 244.8,-480.06z"/>
+        </clipPath>
+          <clipPath id="id212">
+           <path d="M21806.88 4439.27c227.7,-15.54 454.63,-31.08 681.55,-46.62 -75.38,161.04 -150.76,322.33 -226.14,483.12 -75.38,160.81 -151.55,322.08 -226.93,482.88 -239.36,13.42 -479.5,26.84 -718.85,40.27 81.59,-159.63 163.98,-319.73 245.57,-479.59 81.6,-159.85 163.19,-319.97 244.8,-480.06z"/>
+          </clipPath>
+          <clipPath id="id213">
+           <path d="M21806.88 4439.27c227.7,-15.54 454.63,-31.08 681.55,-46.62 -75.38,161.04 -150.76,322.33 -226.14,483.12 -75.38,160.81 -151.55,322.08 -226.93,482.88 -239.36,13.42 -479.5,26.84 -718.85,40.27 81.59,-159.63 163.98,-319.73 245.57,-479.59 81.6,-159.85 163.19,-319.97 244.8,-480.06z"/>
+          </clipPath>
+           <mask id="id214">
+  <radialGradient id="id215" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id215)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id216">
+         <path d="M22512.53 4391c226.15,-15.54 453.07,-31.08 680.77,-46.62 -69.16,162.22 -138.38,324.43 -207.49,486.18 -69.2,161.96 -138.34,324.2 -207.5,486.18 -239.36,13.42 -479.5,26.83 -718.08,40.5 75.38,-161.05 150.73,-322.11 226.15,-483.12 75.33,-160.83 150.76,-322.08 226.15,-483.12z"/>
+        </clipPath>
+          <clipPath id="id217">
+           <path d="M22512.53 4391c226.15,-15.54 453.07,-31.08 680.77,-46.62 -69.16,162.22 -138.38,324.43 -207.49,486.18 -69.2,161.96 -138.34,324.2 -207.5,486.18 -239.36,13.42 -479.5,26.83 -718.08,40.5 75.38,-161.05 150.73,-322.11 226.15,-483.12 75.33,-160.83 150.76,-322.08 226.15,-483.12z"/>
+          </clipPath>
+          <clipPath id="id218">
+           <path d="M22512.53 4391c226.15,-15.54 453.07,-31.08 680.77,-46.62 -69.16,162.22 -138.38,324.43 -207.49,486.18 -69.2,161.96 -138.34,324.2 -207.5,486.18 -239.36,13.42 -479.5,26.83 -718.08,40.5 75.38,-161.05 150.73,-322.11 226.15,-483.12 75.33,-160.83 150.76,-322.08 226.15,-483.12z"/>
+          </clipPath>
+           <mask id="id219">
+  <radialGradient id="id220" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id220)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id221">
+         <path d="M23216.62 4342.73c226.92,-15.54 453.84,-31.08 681.55,-46.85 -62.95,163.4 -125.53,326.7 -188.07,489.72 -62.57,163.06 -125.9,326.31 -188.07,489.23 -239.36,13.42 -479.5,26.84 -718.85,40.5 68.39,-161.98 137.88,-324.05 206.72,-486.18 68.71,-161.84 137.55,-324.19 206.72,-486.42z"/>
+        </clipPath>
+          <clipPath id="id222">
+           <path d="M23216.62 4342.73c226.92,-15.54 453.84,-31.08 681.55,-46.85 -62.95,163.4 -125.53,326.7 -188.07,489.72 -62.57,163.06 -125.9,326.31 -188.07,489.23 -239.36,13.42 -479.5,26.84 -718.85,40.5 68.39,-161.98 137.88,-324.05 206.72,-486.18 68.71,-161.84 137.55,-324.19 206.72,-486.42z"/>
+          </clipPath>
+          <clipPath id="id223">
+           <path d="M23216.62 4342.73c226.92,-15.54 453.84,-31.08 681.55,-46.85 -62.95,163.4 -125.53,326.7 -188.07,489.72 -62.57,163.06 -125.9,326.31 -188.07,489.23 -239.36,13.42 -479.5,26.84 -718.85,40.5 68.39,-161.98 137.88,-324.05 206.72,-486.18 68.71,-161.84 137.55,-324.19 206.72,-486.42z"/>
+          </clipPath>
+           <mask id="id224">
+  <radialGradient id="id225" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id225)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id226">
+         <path d="M21301.74 5428.34c240.13,-13.42 480.27,-26.84 719.63,-40.26 -75.38,161.04 -151.07,322.17 -226.92,483.12 -75.69,160.66 -150.77,321.85 -226.15,482.41 -252.57,11.3 -505.15,22.61 -757.72,34.14 82.37,-159.86 164.03,-319.71 245.57,-479.36 81.64,-159.83 163.2,-319.96 245.58,-480.06z"/>
+        </clipPath>
+          <clipPath id="id227">
+           <path d="M21301.74 5428.34c240.13,-13.42 480.27,-26.84 719.63,-40.26 -75.38,161.04 -151.07,322.17 -226.92,483.12 -75.69,160.66 -150.77,321.85 -226.15,482.41 -252.57,11.3 -505.15,22.61 -757.72,34.14 82.37,-159.86 164.03,-319.71 245.57,-479.36 81.64,-159.83 163.2,-319.96 245.58,-480.06z"/>
+          </clipPath>
+          <clipPath id="id228">
+           <path d="M21301.74 5428.34c240.13,-13.42 480.27,-26.84 719.63,-40.26 -75.38,161.04 -151.07,322.17 -226.92,483.12 -75.69,160.66 -150.77,321.85 -226.15,482.41 -252.57,11.3 -505.15,22.61 -757.72,34.14 82.37,-159.86 164.03,-319.71 245.57,-479.36 81.64,-159.83 163.2,-319.96 245.58,-480.06z"/>
+          </clipPath>
+           <mask id="id229">
+  <radialGradient id="id230" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id230)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id231">
+         <path d="M22046.24 5386.67c239.36,-13.42 479.5,-26.6 719.63,-40.26 -69.16,162.21 -138.38,324.42 -207.49,486.18 -69.21,161.96 -138.34,323.96 -207.5,485.71 -251.79,11.54 -504.36,22.83 -756.16,34.13 75.39,-160.81 149.99,-321.84 225.37,-482.65 75.38,-160.81 150.77,-322.07 226.15,-483.12z"/>
+        </clipPath>
+          <clipPath id="id232">
+           <path d="M22046.24 5386.67c239.36,-13.42 479.5,-26.6 719.63,-40.26 -69.16,162.21 -138.38,324.42 -207.49,486.18 -69.21,161.96 -138.34,323.96 -207.5,485.71 -251.79,11.54 -504.36,22.83 -756.16,34.13 75.39,-160.81 149.99,-321.84 225.37,-482.65 75.38,-160.81 150.77,-322.07 226.15,-483.12z"/>
+          </clipPath>
+          <clipPath id="id233">
+           <path d="M22046.24 5386.67c239.36,-13.42 479.5,-26.6 719.63,-40.26 -69.16,162.21 -138.38,324.42 -207.49,486.18 -69.21,161.96 -138.34,323.96 -207.5,485.71 -251.79,11.54 -504.36,22.83 -756.16,34.13 75.39,-160.81 149.99,-321.84 225.37,-482.65 75.38,-160.81 150.77,-322.07 226.15,-483.12z"/>
+          </clipPath>
+           <mask id="id234">
+  <radialGradient id="id235" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id235)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id236">
+         <path d="M22790.74 5345c240.14,-13.42 479.51,-26.6 719.64,-40.26 -62.17,163.16 -125.47,326.42 -188.08,489.48 -62.5,162.79 -125.12,326.08 -187.29,489.01 -252.57,11.3 -505.14,22.61 -757.72,33.9 69.17,-161.74 137.94,-323.8 206.72,-485.71 68.76,-161.82 137.55,-324.19 206.72,-486.42z"/>
+        </clipPath>
+          <clipPath id="id237">
+           <path d="M22790.74 5345c240.14,-13.42 479.51,-26.6 719.64,-40.26 -62.17,163.16 -125.47,326.42 -188.08,489.48 -62.5,162.79 -125.12,326.08 -187.29,489.01 -252.57,11.3 -505.14,22.61 -757.72,33.9 69.17,-161.74 137.94,-323.8 206.72,-485.71 68.76,-161.82 137.55,-324.19 206.72,-486.42z"/>
+          </clipPath>
+          <clipPath id="id238">
+           <path d="M22790.74 5345c240.14,-13.42 479.51,-26.6 719.64,-40.26 -62.17,163.16 -125.47,326.42 -188.08,489.48 -62.5,162.79 -125.12,326.08 -187.29,489.01 -252.57,11.3 -505.14,22.61 -757.72,33.9 69.17,-161.74 137.94,-323.8 206.72,-485.71 68.76,-161.82 137.55,-324.19 206.72,-486.42z"/>
+          </clipPath>
+           <mask id="id239">
+  <radialGradient id="id240" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id240)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id241">
+         <path d="M19589.69 4591.36c226.15,-15.54 453.08,-31.08 680.78,-46.85 -96.37,157.75 -191.96,315.49 -287.54,472.99 -95.59,157.5 -191.95,315.26 -287.54,472.76 -240.14,13.42 -479.5,27.08 -718.08,40.5 101.81,-156.33 204.45,-313.1 306.19,-469.47 101.85,-156.52 204.39,-313.13 306.19,-469.93z"/>
+        </clipPath>
+          <clipPath id="id242">
+          </clipPath>
+          <clipPath id="id243">
+           <path d="M19589.69 4591.36c226.15,-15.54 453.08,-31.08 680.78,-46.85 -96.37,157.75 -191.96,315.49 -287.54,472.99 -95.59,157.5 -191.95,315.26 -287.54,472.76 -240.14,13.42 -479.5,27.08 -718.08,40.5 101.81,-156.33 204.45,-313.1 306.19,-469.47 101.85,-156.52 204.39,-313.13 306.19,-469.93z"/>
+          </clipPath>
+           <mask id="id244">
+  <radialGradient id="id245" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id245)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id246">
+         <path d="M20293.78 4543.09c226.93,-15.77 453.85,-31.31 681.56,-46.85 -89.38,158.92 -179.77,317.47 -268.9,476.3 -88.83,158.3 -178.74,317.37 -268.11,475.83 -239.36,13.65 -478.72,27.08 -718.85,40.49 95.58,-157.27 192.19,-315.11 287.54,-472.76 95.04,-157.12 191.18,-315.25 286.76,-472.99z"/>
+        </clipPath>
+          <clipPath id="id247">
+          </clipPath>
+          <clipPath id="id248">
+           <path d="M20293.78 4543.09c226.93,-15.77 453.85,-31.31 681.56,-46.85 -89.38,158.92 -179.77,317.47 -268.9,476.3 -88.83,158.3 -178.74,317.37 -268.11,475.83 -239.36,13.65 -478.72,27.08 -718.85,40.49 95.58,-157.27 192.19,-315.11 287.54,-472.76 95.04,-157.12 191.18,-315.25 286.76,-472.99z"/>
+          </clipPath>
+           <mask id="id249">
+  <radialGradient id="id250" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id250)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id251">
+         <path d="M20998.65 4494.59c226.93,-15.54 453.85,-31.08 681.56,-46.62 -83.16,159.86 -166.66,319.79 -249.46,479.36 -82.73,159.45 -165.53,319.73 -248.69,479.36 -239.36,13.41 -478.72,26.83 -718.85,40.26 89.38,-158.45 179.05,-317.44 268.12,-476.05 88.88,-158.28 177.96,-317.38 267.33,-476.3z"/>
+        </clipPath>
+          <clipPath id="id252">
+           <path d="M20717.72 5432.7c254.67,-359.71 564.34,-691.01 911.2,-981.23l51.29 -3.5c-83.16,159.86 -166.66,319.79 -249.46,479.36 -82.73,159.45 -165.53,319.73 -248.69,479.36l-464.33 26.02z"/>
+          </clipPath>
+          <clipPath id="id253">
+           <path d="M20998.65 4494.59c226.93,-15.54 453.85,-31.08 681.56,-46.62 -83.16,159.86 -166.66,319.79 -249.46,479.36 -82.73,159.45 -165.53,319.73 -248.69,479.36 -239.36,13.41 -478.72,26.83 -718.85,40.26 89.38,-158.45 179.05,-317.44 268.12,-476.05 88.88,-158.28 177.96,-317.38 267.33,-476.3z"/>
+          </clipPath>
+           <mask id="id254">
+  <radialGradient id="id255" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id255)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id256">
+         <path d="M18958.66 5559.48c238.58,-13.18 478.72,-26.83 718.86,-40.26 -96.37,157.75 -192.19,315.35 -288.32,472.99 -95.82,157.13 -191.18,315.02 -287.55,472.29 -252.57,11.3 -505.14,22.84 -756.15,33.9 102.58,-156.33 204.12,-313.07 306.19,-469.23 102.3,-156.51 204.39,-313.13 306.97,-469.7z"/>
+        </clipPath>
+          <clipPath id="id257">
+          </clipPath>
+          <clipPath id="id258">
+           <path d="M18958.66 5559.48c238.58,-13.18 478.72,-26.83 718.86,-40.26 -96.37,157.75 -192.19,315.35 -288.32,472.99 -95.82,157.13 -191.18,315.02 -287.55,472.29 -252.57,11.3 -505.14,22.84 -756.15,33.9 102.58,-156.33 204.12,-313.07 306.19,-469.23 102.3,-156.51 204.39,-313.13 306.97,-469.7z"/>
+          </clipPath>
+           <mask id="id259">
+  <radialGradient id="id260" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id260)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id261">
+         <path d="M19702.38 5517.81c240.14,-13.42 480.27,-26.83 719.64,-40.26 -89.37,158.69 -178.75,317.62 -268.12,476.05 -89.37,158.45 -178.74,317.13 -268.12,475.59 -252.57,11.54 -505.14,22.83 -757.7,34.13 96.36,-157.5 190.85,-315.22 286.77,-472.52 96.03,-157.48 191.17,-315.26 287.53,-473z"/>
+        </clipPath>
+          <clipPath id="id262">
+          </clipPath>
+          <clipPath id="id263">
+           <path d="M19702.38 5517.81c240.14,-13.42 480.27,-26.83 719.64,-40.26 -89.37,158.69 -178.75,317.62 -268.12,476.05 -89.37,158.45 -178.74,317.13 -268.12,475.59 -252.57,11.54 -505.14,22.83 -757.7,34.13 96.36,-157.5 190.85,-315.22 286.77,-472.52 96.03,-157.48 191.17,-315.26 287.53,-473z"/>
+          </clipPath>
+           <mask id="id264">
+  <radialGradient id="id265" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id265)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+        <clipPath id="id266">
+         <path d="M20446.89 5476.14c240.13,-13.43 480.27,-26.85 720.41,-40.26 -83.15,159.86 -166.31,319.74 -249.46,479.35 -83.15,159.63 -165.53,319.26 -248.68,478.89 -252.58,11.3 -505.15,22.61 -757.72,33.9 90.14,-158.45 178.21,-317.44 267.33,-475.58 89.61,-159 178.74,-317.61 268.12,-476.3z"/>
+        </clipPath>
+          <clipPath id="id267">
+           <path d="M20194.6 6415.35c122.18,-332.3 293.1,-652.46 502.57,-953.2l470.12 -26.27c-83.15,159.86 -166.31,319.74 -249.46,479.35 -83.15,159.63 -165.53,319.26 -248.68,478.89l-474.55 21.24z"/>
+          </clipPath>
+          <clipPath id="id268">
+           <path d="M20446.89 5476.14c240.13,-13.43 480.27,-26.85 720.41,-40.26 -83.15,159.86 -166.31,319.74 -249.46,479.35 -83.15,159.63 -165.53,319.26 -248.68,478.89 -252.58,11.3 -505.15,22.61 -757.72,33.9 90.14,-158.45 178.21,-317.44 267.33,-475.58 89.61,-159 178.74,-317.61 268.12,-476.3z"/>
+          </clipPath>
+           <mask id="id269">
+  <radialGradient id="id270" gradientUnits="userSpaceOnUse" cx="19992.29" cy="3243.97" r="0" fx="19992.29" fy="3243.97">
+   <stop offset="0" style="stop-opacity:0.65098; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </radialGradient>
+            <rect style="fill:url(#id270)" x="19988.94" y="3240.62" width="7119.36" height="6415.82"/>
+           </mask>
+      <clipPath id="id271">
+       <path d="M14773.48 7228.5l1603.08 0 -170.65 1536.8c-5.64,50.88 31.36,92.5 82.23,92.5l1146.11 0c152.63,0 291.38,-124.88 308.32,-277.51l150.11 -1351.79 1523.22 0c152.63,0 294.5,-124.88 315.27,-277.51l170.21 -1250.96c6.92,-50.88 -29.03,-92.49 -79.9,-92.49l-1748.8 0 149.55 -1346.77c5.65,-50.88 -31.36,-92.5 -82.23,-92.5l-1146.11 0c-152.63,0 -291.37,124.88 -308.32,277.51l-129 1161.77 -1377.51 0c-152.62,0 -294.49,124.88 -315.26,277.51l-170.22 1250.95c-6.93,50.88 29.03,92.5 79.91,92.5z"/>
+      </clipPath>
+     <clipPath id="id272">
+      <path d="M4800.94 4282.89c493.72,-127.51 2020.02,-1020.58 6590.15,-898.1 2607.03,69.87 4158.89,948.96 5012.79,1690.08l72.43 -652.33c28.75,-258.87 257.37,-464.81 517.58,-464.81l1141.04 0c-1257.74,-656.36 -3768.05,-1611.07 -6553.83,-1440.22 -4059.31,248.96 -6003.38,1383.53 -6780.15,1765.39z"/>
+     </clipPath>
+  <linearGradient id="id273" gradientUnits="userSpaceOnUse" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+   <stop offset="0" style="stop-opacity:1; stop-color:#031351"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#22326D"/>
+  </linearGradient>
+  <linearGradient id="id274" gradientUnits="userSpaceOnUse" x1="15783.45" y1="7771.72" x2="19019.09" y2="4536.09">
+   <stop offset="0" style="stop-opacity:1; stop-color:#F36E20"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#FFDC00"/>
+  </linearGradient>
+  <linearGradient id="id275" gradientUnits="userSpaceOnUse" x1="10904.42" y1="5732.26" x2="12512.84" y2="1179.89">
+   <stop offset="0" style="stop-opacity:1; stop-color:#F15921"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#FFCA01"/>
+  </linearGradient>
+  <linearGradient id="id276" gradientUnits="userSpaceOnUse" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+   <stop offset="0" style="stop-opacity:1; stop-color:#031351"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#2E2E76"/>
+  </linearGradient>
+  <linearGradient id="id277" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id278" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id279" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id280" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id281" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id282" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id283" gradientUnits="userSpaceOnUse" x1="24374.84" y1="11744.48" x2="18210.97" y2="6549.72">
+   <stop offset="0" style="stop-opacity:1; stop-color:#FEFEFE"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#D0D2D4"/>
+  </linearGradient>
+  <linearGradient id="id284" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id285" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id286" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id287" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id288" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id289" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id290" gradientUnits="userSpaceOnUse" xlink:href="#id274" x1="6950.59" y1="3254.79" x2="17696.03" y2="3254.75">
+  </linearGradient>
+  <linearGradient id="id291" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id292" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id293" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id294" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id295" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id296" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id297" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id298" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id299" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id300" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id301" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id302" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id303" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id304" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id305" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id306" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id307" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id308" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id309" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id310" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id311" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id312" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id313" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id314" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id315" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id316" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id317" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id318" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id319" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id320" gradientUnits="userSpaceOnUse" x1="25629.31" y1="10590.17" x2="17648.67" y2="5553.23">
+   <stop offset="0" style="stop-opacity:1; stop-color:#B5B6DB"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#9FA0C1"/>
+  </linearGradient>
+  <linearGradient id="id321" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id322" gradientUnits="userSpaceOnUse" xlink:href="#id275" x1="15687.35" y1="7846.51" x2="19127.7" y2="4415.87">
+  </linearGradient>
+  <linearGradient id="id323" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id324" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id325" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id326" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id327" gradientUnits="userSpaceOnUse" x1="20335.33" y1="3896.01" x2="20001.9" y2="1409.49">
+   <stop offset="0" style="stop-opacity:0.698039; stop-color:#FEFEFE"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:#F5811E"/>
+  </linearGradient>
+  <linearGradient id="id328" gradientUnits="userSpaceOnUse" xlink:href="#id283" x1="25099.83" y1="10493.42" x2="17910.17" y2="5620.92">
+  </linearGradient>
+  <linearGradient id="id329" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id330" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id331" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <linearGradient id="id332" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id333" gradientUnits="userSpaceOnUse" xlink:href="#id276" x1="25485.5" y1="6177.39" x2="19658.66" y2="4586.62">
+  </linearGradient>
+  <linearGradient id="id334" gradientUnits="userSpaceOnUse" xlink:href="#id273" x1="22120.77" y1="10657.28" x2="16256.24" y2="8423.18">
+  </linearGradient>
+  <radialGradient id="id335" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.0289325 -1.02041 1.02041 -0.0289325 16210 23521)" cx="19372.21" cy="3647.9" r="996.87" fx="19372.21" fy="3647.9">
+   <stop offset="0" style="stop-opacity:1; stop-color:#FFCA01"/>
+   <stop offset="0.54902" style="stop-opacity:0.568627; stop-color:#F5871E"/>
+   <stop offset="0.768627" style="stop-opacity:0.286275; stop-color:#AF520F"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:#691E00"/>
+  </radialGradient>
+  <radialGradient id="id336" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.357511 -0.619228 0.619228 0.357511 9992 14597)" cx="19414.46" cy="4007.36" r="2281.58" fx="19414.46" fy="4007.36">
+   <stop offset="0" style="stop-opacity:1; stop-color:#FFF100"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#F15921"/>
+  </radialGradient>
+ </defs>
+ <g id="Camada_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="LOGO_x0020_BRANCA_x0020_E_x0020_LARANJA_x0020_">
+   <g>
+    <polygon class="fil0" points="15387.58,10979.08 15560.45,11007.24 24641.08,11843.67 26349.06,4062.71 26262.63,4048.63 18193.39,6559.67 "/>
+    <polygon class="fil1" points="24468.21,11815.51 15387.58,10979.09 19420.94,4551.98 26262.63,4048.63 "/>
+    <g style="clip-path:url(#id0)">
+     <g>
+      <image x="15066.95" y="6210.11" width="10722.44" height="5916.01" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID1.png"/>
+     </g>
+    </g>
+    <polygon class="fil2" points="24468.21,11815.51 15387.58,10979.09 19420.94,4551.98 26262.63,4048.63 "/>
+    <polygon class="fil3" points="24468.21,11815.51 15387.58,10979.08 18193.39,6559.67 25742.24,6301.05 "/>
+    <g>
+     <g>
+      <g>
+       <path class="fil4" d="M23168.64 6462.3c253.32,-9.18 505.66,-18.37 758.98,-27.05 -128.64,399.56 -256.29,798.61 -383.94,1197.66 -264.21,1.02 -528.41,2.04 -793.61,3.06 139.53,-391.39 279.05,-782.28 418.57,-1173.67z"/>
+       <g style="clip-path:url(#id1)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id2)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID2.png"/>
+         </g>
+         <g style="clip-path:url(#id3)">
+          <path id="_1" class="fil2 str0" style="mask:url(#id4)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M23168.64 6462.3c253.32,-9.18 505.66,-18.37 758.98,-27.05 -128.64,399.56 -256.29,798.61 -383.94,1197.66 -264.21,1.02 -528.41,2.04 -793.61,3.06 139.53,-391.39 279.05,-782.28 418.57,-1173.67z"/>
+       <path class="fil5" d="M23953.35 6434.23c253.32,-9.19 506.64,-18.37 758.98,-27.55 -116.77,407.72 -232.54,815.44 -348.32,1223.17 -264.21,1.02 -528.42,2.04 -792.63,3.06 126.66,-399.56 254.31,-799.12 381.97,-1198.68z"/>
+       <g style="clip-path:url(#id6)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id7)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID3.png"/>
+         </g>
+         <g style="clip-path:url(#id8)">
+          <path id="_1_164" class="fil2 str0" style="mask:url(#id9)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M23953.35 6434.23c253.32,-9.19 506.64,-18.37 758.98,-27.55 -116.77,407.72 -232.54,815.44 -348.32,1223.17 -264.21,1.02 -528.42,2.04 -792.63,3.06 126.66,-399.56 254.31,-799.12 381.97,-1198.68z"/>
+       <path class="fil6" d="M24739.05 6405.66c252.33,-9.19 505.66,-18.38 758.98,-27.05 -104.9,415.89 -208.8,831.78 -312.7,1247.66 -265.2,1.53 -529.4,2.04 -793.61,3.06 115.77,-407.72 230.56,-815.45 347.33,-1223.68z"/>
+       <g style="clip-path:url(#id11)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id12)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID4.png"/>
+         </g>
+         <g style="clip-path:url(#id13)">
+          <path id="_1_165" class="fil2 str0" style="mask:url(#id14)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M24739.05 6405.66c252.33,-9.19 505.66,-18.38 758.98,-27.05 -104.9,415.89 -208.8,831.78 -312.7,1247.66 -265.2,1.53 -529.4,2.04 -793.61,3.06 115.77,-407.72 230.56,-815.45 347.33,-1223.68z"/>
+       <path class="fil7" d="M22738.19 7671.18c265.2,-0.51 529.4,-1.53 794.6,-2.04 -128.64,399.56 -255.3,798.6 -382.95,1197.14 -277.07,-7.14 -553.15,-14.8 -829.24,-21.94 138.54,-390.37 278.06,-781.26 417.59,-1173.16z"/>
+       <g style="clip-path:url(#id16)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id17)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID5.png"/>
+         </g>
+         <g style="clip-path:url(#id18)">
+          <path id="_1_166" class="fil2 str0" style="mask:url(#id19)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M22738.19 7671.18c265.2,-0.51 529.4,-1.53 794.6,-2.04 -128.64,399.56 -255.3,798.6 -382.95,1197.14 -277.07,-7.14 -553.15,-14.8 -829.24,-21.94 138.54,-390.37 278.06,-781.26 417.59,-1173.16z"/>
+       <path class="fil8" d="M22307.74 8880.57c276.08,7.14 553.15,14.8 829.24,22.45 -127.65,399.05 -255.3,798.1 -382.95,1197.15 -287.95,-15.82 -575.91,-31.64 -863.87,-46.95 138.54,-390.37 278.07,-781.77 417.59,-1172.65z"/>
+       <g style="clip-path:url(#id21)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id22)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID6.png"/>
+         </g>
+         <g style="clip-path:url(#id23)">
+          <path id="_1_167" class="fil2 str0" style="mask:url(#id24)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M22307.74 8880.57c276.08,7.14 553.15,14.8 829.24,22.45 -127.65,399.05 -255.3,798.1 -382.95,1197.15 -287.95,-15.82 -575.91,-31.64 -863.87,-46.95 138.54,-390.37 278.07,-781.77 417.59,-1172.65z"/>
+       <path class="fil9" d="M21877.29 10088.94c288.95,15.82 576.9,31.64 865.85,47.46 -128.64,399.05 -256.29,798.09 -382.95,1196.63 -299.83,-23.98 -599.66,-47.46 -900.48,-71.44 138.54,-390.88 278.06,-781.77 417.59,-1172.65z"/>
+       <g style="clip-path:url(#id26)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id27)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID7.png"/>
+         </g>
+         <g style="clip-path:url(#id28)">
+          <path id="_1_168" class="fil2 str0" style="mask:url(#id29)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M21877.29 10088.94c288.95,15.82 576.9,31.64 865.85,47.46 -128.64,399.05 -256.29,798.09 -382.95,1196.63 -299.83,-23.98 -599.66,-47.46 -900.48,-71.44 138.54,-390.88 278.06,-781.77 417.59,-1172.65z"/>
+       <path class="fil10" d="M23560.5 7669.14c264.21,-1.02 529.41,-1.53 793.62,-2.55 -115.78,407.72 -231.56,815.45 -347.33,1222.15 -276.08,-7.14 -552.17,-14.29 -829.24,-21.94 127.65,-398.53 255.3,-798.09 382.95,-1197.65z"/>
+       <g style="clip-path:url(#id31)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id32)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID8.png"/>
+         </g>
+         <g style="clip-path:url(#id33)">
+          <path id="_1_169" class="fil2 str0" style="mask:url(#id34)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M23560.5 7669.14c264.21,-1.02 529.41,-1.53 793.62,-2.55 -115.78,407.72 -231.56,815.45 -347.33,1222.15 -276.08,-7.14 -552.17,-14.29 -829.24,-21.94 127.65,-398.53 255.3,-798.09 382.95,-1197.65z"/>
+       <path class="fil11" d="M23165.67 8903.54c277.07,7.65 553.15,15.31 830.23,22.96 -115.78,407.21 -231.56,814.94 -347.33,1222.15 -287.96,-15.82 -575.92,-31.13 -864.86,-46.95 127.65,-399.05 255.31,-798.61 381.97,-1198.16z"/>
+       <g style="clip-path:url(#id36)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id37)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID9.png"/>
+         </g>
+         <g style="clip-path:url(#id38)">
+          <path id="_1_170" class="fil2 str0" style="mask:url(#id39)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M23165.67 8903.54c277.07,7.65 553.15,15.31 830.23,22.96 -115.78,407.21 -231.56,814.94 -347.33,1222.15 -287.96,-15.82 -575.92,-31.13 -864.86,-46.95 127.65,-399.05 255.31,-798.61 381.97,-1198.16z"/>
+       <path class="fil12" d="M22772.82 10137.93c288.95,15.82 576.91,31.64 865.85,47.46 -116.76,407.72 -232.54,814.94 -347.33,1222.15 -299.83,-23.99 -600.65,-47.97 -900.48,-71.95 126.66,-399.05 254.31,-798.1 381.96,-1197.66z"/>
+       <g style="clip-path:url(#id41)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id42)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID10.png"/>
+         </g>
+         <g style="clip-path:url(#id43)">
+          <path id="_1_171" class="fil2 str0" style="mask:url(#id44)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M22772.82 10137.93c288.95,15.82 576.91,31.64 865.85,47.46 -116.76,407.72 -232.54,814.94 -347.33,1222.15 -299.83,-23.99 -600.65,-47.97 -900.48,-71.95 126.66,-399.05 254.31,-798.1 381.96,-1197.66z"/>
+       <path class="fil13" d="M24381.82 7666.59c264.21,-1.02 529.4,-2.04 794.6,-2.55 -103.9,415.89 -207.8,831.78 -311.7,1247.15 -277.07,-7.14 -553.16,-14.29 -829.24,-21.43 114.79,-407.21 230.56,-815.44 346.34,-1223.17z"/>
+       <g style="clip-path:url(#id46)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id47)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID11.png"/>
+         </g>
+         <g style="clip-path:url(#id48)">
+          <path id="_1_172" class="fil2 str0" style="mask:url(#id49)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M24381.82 7666.59c264.21,-1.02 529.4,-2.04 794.6,-2.55 -103.9,415.89 -207.8,831.78 -311.7,1247.15 -277.07,-7.14 -553.16,-14.29 -829.24,-21.43 114.79,-407.21 230.56,-815.44 346.34,-1223.17z"/>
+       <path class="fil14" d="M24024.6 8927.01c276.08,7.66 553.15,15.31 830.22,22.45 -103.9,415.88 -207.8,831.78 -311.71,1247.15 -288.95,-15.31 -576.91,-31.13 -864.86,-46.43 115.77,-407.21 230.56,-815.44 346.34,-1223.17z"/>
+       <g style="clip-path:url(#id51)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id52)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID12.png"/>
+         </g>
+         <g style="clip-path:url(#id53)">
+          <path id="_1_173" class="fil2 str0" style="mask:url(#id54)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M24024.6 8927.01c276.08,7.66 553.15,15.31 830.22,22.45 -103.9,415.88 -207.8,831.78 -311.71,1247.15 -288.95,-15.31 -576.91,-31.13 -864.86,-46.43 115.77,-407.21 230.56,-815.44 346.34,-1223.17z"/>
+       <path class="fil15" d="M23668.36 10187.43c287.95,15.31 576.9,31.13 865.85,46.95 -104.89,415.88 -208.79,831.78 -311.71,1247.15 -300.82,-23.47 -600.65,-47.45 -900.48,-71.44 114.79,-407.21 229.57,-814.94 346.34,-1222.66z"/>
+       <g style="clip-path:url(#id56)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id57)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID13.png"/>
+         </g>
+         <g style="clip-path:url(#id58)">
+          <path id="_1_174" class="fil2 str0" style="mask:url(#id59)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M23668.36 10187.43c287.95,15.31 576.9,31.13 865.85,46.95 -104.89,415.88 -208.79,831.78 -311.71,1247.15 -300.82,-23.47 -600.65,-47.45 -900.48,-71.44 114.79,-407.21 229.57,-814.94 346.34,-1222.66z"/>
+      </g>
+      <g>
+       <path class="fil16" d="M20698.74 6551.6c253.32,-9.19 506.64,-18.37 758.98,-27.55 -165.25,373.02 -330.51,746.05 -495.76,1119.07 -264.21,1.02 -528.41,2.04 -793.61,3.06 177.13,-364.86 354.26,-729.72 530.39,-1094.58z"/>
+       <g style="clip-path:url(#id61)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id62)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID14.png"/>
+         </g>
+         <g style="clip-path:url(#id63)">
+          <path id="_1_175" class="fil2 str0" style="mask:url(#id64)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M20698.74 6551.6c253.32,-9.19 506.64,-18.37 758.98,-27.55 -165.25,373.02 -330.51,746.05 -495.76,1119.07 -264.21,1.02 -528.41,2.04 -793.61,3.06 177.13,-364.86 354.26,-729.72 530.39,-1094.58z"/>
+       <path class="fil17" d="M21484.44 6523.03c251.35,-8.68 504.67,-17.86 757.99,-27.05 -154.37,381.7 -306.76,762.89 -460.14,1144.07 -265.2,1.03 -529.41,2.04 -792.63,2.55 165.26,-373.02 329.52,-746.05 494.77,-1119.58z"/>
+       <g style="clip-path:url(#id66)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id67)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID15.png"/>
+         </g>
+         <g style="clip-path:url(#id68)">
+          <path id="_1_176" class="fil2 str0" style="mask:url(#id69)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M21484.44 6523.03c251.35,-8.68 504.67,-17.86 757.99,-27.05 -154.37,381.7 -306.76,762.89 -460.14,1144.07 -265.2,1.03 -529.41,2.04 -792.63,2.55 165.26,-373.02 329.52,-746.05 494.77,-1119.58z"/>
+       <path class="fil18" d="M22268.16 6494.96c253.32,-9.18 505.66,-18.37 758.98,-27.56 -141.51,389.86 -283.01,779.22 -424.51,1169.08 -264.21,1.03 -529.4,2.04 -793.61,3.57 153.38,-381.7 305.77,-763.39 459.14,-1145.09z"/>
+       <g style="clip-path:url(#id71)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id72)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID16.png"/>
+         </g>
+         <g style="clip-path:url(#id73)">
+          <path id="_1_177" class="fil2 str0" style="mask:url(#id74)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M22268.16 6494.96c253.32,-9.18 505.66,-18.37 758.98,-27.56 -141.51,389.86 -283.01,779.22 -424.51,1169.08 -264.21,1.03 -529.4,2.04 -793.61,3.57 153.38,-381.7 305.77,-763.39 459.14,-1145.09z"/>
+       <path class="fil19" d="M20153.5 7679.35c264.21,-1.02 529.41,-1.53 794.6,-2.55 -166.24,373.53 -331.5,746.05 -496.75,1118.56 -276.08,-7.65 -552.17,-14.8 -828.25,-21.94 176.14,-364.35 352.27,-728.7 530.39,-1094.07z"/>
+       <g style="clip-path:url(#id76)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id77)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID17.png"/>
+         </g>
+         <g style="clip-path:url(#id78)">
+          <path id="_1_178" class="fil2 str0" style="mask:url(#id79)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M20153.5 7679.35c264.21,-1.02 529.41,-1.53 794.6,-2.55 -166.24,373.53 -331.5,746.05 -496.75,1118.56 -276.08,-7.65 -552.17,-14.8 -828.25,-21.94 176.14,-364.35 352.27,-728.7 530.39,-1094.07z"/>
+       <path class="fil20" d="M19606.29 8807.09c277.07,7.14 553.15,14.8 830.22,22.45 -165.25,373.02 -330.51,745.54 -495.76,1118.04 -287.96,-15.81 -575.92,-31.13 -863.87,-46.94 176.13,-363.84 353.27,-728.7 529.4,-1093.56z"/>
+       <g style="clip-path:url(#id81)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id82)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID18.png"/>
+         </g>
+         <g style="clip-path:url(#id83)">
+          <path id="_1_179" class="fil2 str0" style="mask:url(#id84)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M19606.29 8807.09c277.07,7.14 553.15,14.8 830.22,22.45 -165.25,373.02 -330.51,745.54 -495.76,1118.04 -287.96,-15.81 -575.92,-31.13 -863.87,-46.94 176.13,-363.84 353.27,-728.7 529.4,-1093.56z"/>
+       <path class="fil21" d="M19060.06 9934.32c288.95,15.82 576.9,31.13 865.85,47.46 -165.25,372.51 -330.51,745.54 -494.77,1117.54 -299.83,-23.99 -599.66,-47.97 -900.48,-71.45 176.14,-364.35 353.27,-729.21 529.41,-1093.56z"/>
+       <g style="clip-path:url(#id86)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id87)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID19.png"/>
+         </g>
+         <g style="clip-path:url(#id88)">
+          <path id="_1_180" class="fil2 str0" style="mask:url(#id89)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M19060.06 9934.32c288.95,15.82 576.9,31.13 865.85,47.46 -165.25,372.51 -330.51,745.54 -494.77,1117.54 -299.83,-23.99 -599.66,-47.97 -900.48,-71.45 176.14,-364.35 353.27,-729.21 529.41,-1093.56z"/>
+       <path class="fil22" d="M20974.83 7676.8c264.21,-0.51 529.4,-1.53 793.61,-2.04 -154.37,381.19 -306.76,762.38 -460.14,1143.05 -276.08,-7.14 -552.17,-14.29 -828.25,-21.94 164.27,-372.51 329.52,-745.53 494.77,-1119.07z"/>
+       <g style="clip-path:url(#id91)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id92)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID20.png"/>
+         </g>
+         <g style="clip-path:url(#id93)">
+          <path id="_1_181" class="fil2 str0" style="mask:url(#id94)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M20974.83 7676.8c264.21,-0.51 529.4,-1.53 793.61,-2.04 -154.37,381.19 -306.76,762.38 -460.14,1143.05 -276.08,-7.14 -552.17,-14.29 -828.25,-21.94 164.27,-372.51 329.52,-745.53 494.77,-1119.07z"/>
+       <path class="fil23" d="M20465.21 8830.06c275.1,7.65 552.17,15.31 829.24,22.96 -153.38,381.19 -306.76,762.38 -460.14,1143.06 -287.96,-15.82 -575.92,-31.13 -863.87,-46.95 165.25,-372.52 329.52,-745.54 494.77,-1119.07z"/>
+       <g style="clip-path:url(#id96)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id97)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID21.png"/>
+         </g>
+         <g style="clip-path:url(#id98)">
+          <path id="_1_182" class="fil2 str0" style="mask:url(#id99)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M20465.21 8830.06c275.1,7.65 552.17,15.31 829.24,22.96 -153.38,381.19 -306.76,762.38 -460.14,1143.06 -287.96,-15.82 -575.92,-31.13 -863.87,-46.95 165.25,-372.52 329.52,-745.54 494.77,-1119.07z"/>
+       <path class="fil24" d="M19955.6 9983.31c287.96,15.82 575.91,31.64 864.86,47.46 -153.38,381.19 -306.76,762.38 -459.15,1143.06 -299.83,-23.98 -599.66,-47.97 -899.49,-71.95 164.26,-372.51 328.53,-745.54 493.78,-1118.56z"/>
+       <g style="clip-path:url(#id101)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id102)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID22.png"/>
+         </g>
+         <g style="clip-path:url(#id103)">
+          <path id="_1_183" class="fil2 str0" style="mask:url(#id104)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M19955.6 9983.31c287.96,15.82 575.91,31.64 864.86,47.46 -153.38,381.19 -306.76,762.38 -459.15,1143.06 -299.83,-23.98 -599.66,-47.97 -899.49,-71.95 164.26,-372.51 328.53,-745.54 493.78,-1118.56z"/>
+       <path class="fil25" d="M21796.15 7674.24c264.21,-0.51 529.41,-1.53 793.61,-2.55 -141.51,389.86 -283.01,779.73 -424.51,1168.57 -276.08,-7.14 -552.17,-14.29 -828.25,-21.94 152.39,-380.68 305.77,-762.37 459.15,-1144.07z"/>
+       <g style="clip-path:url(#id106)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id107)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID23.png"/>
+         </g>
+         <g style="clip-path:url(#id108)">
+          <path id="_1_184" class="fil2 str0" style="mask:url(#id109)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M21796.15 7674.24c264.21,-0.51 529.41,-1.53 793.61,-2.55 -141.51,389.86 -283.01,779.73 -424.51,1168.57 -276.08,-7.14 -552.17,-14.29 -828.25,-21.94 152.39,-380.68 305.77,-762.37 459.15,-1144.07z"/>
+       <path class="fil26" d="M21322.16 8853.53c277.07,7.65 554.14,15.31 830.22,22.45 -141.51,389.86 -283.01,779.22 -423.53,1168.57 -288.95,-15.81 -576.9,-31.13 -864.86,-46.95 152.39,-381.19 305.77,-762.38 458.16,-1144.07z"/>
+       <g style="clip-path:url(#id111)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id112)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID24.png"/>
+         </g>
+         <g style="clip-path:url(#id113)">
+          <path id="_1_185" class="fil2 str0" style="mask:url(#id114)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M21322.16 8853.53c277.07,7.65 554.14,15.31 830.22,22.45 -141.51,389.86 -283.01,779.22 -423.53,1168.57 -288.95,-15.81 -576.9,-31.13 -864.86,-46.95 152.39,-381.19 305.77,-762.38 458.16,-1144.07z"/>
+       <path class="fil27" d="M20850.14 10032.3c288.95,15.82 576.91,31.64 865.85,47.46 -142.5,389.35 -283.01,779.21 -423.52,1168.06 -300.82,-23.98 -600.65,-47.97 -900.48,-71.44 152.39,-381.19 304.78,-762.38 458.15,-1144.07z"/>
+       <g style="clip-path:url(#id116)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id117)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID25.png"/>
+         </g>
+         <g style="clip-path:url(#id118)">
+          <path id="_1_186" class="fil2 str0" style="mask:url(#id119)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M20850.14 10032.3c288.95,15.82 576.91,31.64 865.85,47.46 -142.5,389.35 -283.01,779.21 -423.52,1168.06 -300.82,-23.98 -600.65,-47.97 -900.48,-71.44 152.39,-381.19 304.78,-762.38 458.15,-1144.07z"/>
+      </g>
+      <g>
+       <path class="fil28" d="M18229.83 6640.9c251.35,-9.19 504.67,-18.38 757.99,-27.56 -202.86,347 -404.72,693.49 -608.57,1039.98 -264.21,1.02 -528.41,2.04 -791.63,3.06 214.73,-338.32 428.47,-676.65 642.21,-1015.48z"/>
+       <g style="clip-path:url(#id121)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id122)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID26.png"/>
+         </g>
+         <g style="clip-path:url(#id123)">
+          <path id="_1_187" class="fil2 str0" style="mask:url(#id124)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M18229.83 6640.9c251.35,-9.19 504.67,-18.38 757.99,-27.56 -202.86,347 -404.72,693.49 -608.57,1039.98 -264.21,1.02 -528.41,2.04 -791.63,3.06 214.73,-338.32 428.47,-676.65 642.21,-1015.48z"/>
+       <path class="fil29" d="M19013.55 6612.32c253.33,-9.19 505.66,-18.37 758.98,-27.55 -190.98,355.16 -380.98,710.33 -571.96,1064.98 -265.2,1.03 -529.41,2.55 -793.62,3.57 202.86,-347 404.72,-694 606.59,-1040.99z"/>
+       <g style="clip-path:url(#id126)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id127)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID27.png"/>
+         </g>
+         <g style="clip-path:url(#id128)">
+          <path id="_1_188" class="fil2 str0" style="mask:url(#id129)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M19013.55 6612.32c253.33,-9.19 505.66,-18.37 758.98,-27.55 -190.98,355.16 -380.98,710.33 -571.96,1064.98 -265.2,1.03 -529.41,2.55 -793.62,3.57 202.86,-347 404.72,-694 606.59,-1040.99z"/>
+       <path class="fil30" d="M19798.26 6584.26c253.32,-9.19 505.66,-18.37 758.98,-27.55 -179.11,363.32 -357.22,726.65 -536.33,1089.98 -264.21,1.02 -529.4,2.04 -793.61,3.57 190.98,-355.16 380.97,-710.33 570.96,-1066z"/>
+       <g style="clip-path:url(#id131)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id132)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID28.png"/>
+         </g>
+         <g style="clip-path:url(#id133)">
+          <path id="_1_189" class="fil2 str0" style="mask:url(#id134)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M19798.26 6584.26c253.32,-9.19 505.66,-18.37 758.98,-27.55 -179.11,363.32 -357.22,726.65 -536.33,1089.98 -264.21,1.02 -529.4,2.04 -793.61,3.57 190.98,-355.16 380.97,-710.33 570.96,-1066z"/>
+       <path class="fil31" d="M17568.82 7687c263.22,-0.51 528.41,-1.53 792.62,-2.04 -203.84,346.49 -405.71,692.98 -608.56,1038.96 -276.09,-7.14 -552.17,-14.29 -827.26,-21.94 213.74,-337.82 427.48,-676.14 643.2,-1014.97z"/>
+       <g style="clip-path:url(#id136)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id137)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID29.png"/>
+         </g>
+         <g style="clip-path:url(#id138)">
+          <path id="_1_190" class="fil2 str0" style="mask:url(#id139)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M17568.82 7687c263.22,-0.51 528.41,-1.53 792.62,-2.04 -203.84,346.49 -405.71,692.98 -608.56,1038.96 -276.09,-7.14 -552.17,-14.29 -827.26,-21.94 213.74,-337.82 427.48,-676.14 643.2,-1014.97z"/>
+       <path class="fil32" d="M16905.82 8733.1c275.1,7.65 552.17,15.31 828.25,22.96 -201.87,346.49 -404.72,692.97 -607.58,1038.95 -287.96,-15.31 -575.92,-31.13 -862.88,-46.95 213.74,-337.81 428.48,-676.14 642.21,-1014.97z"/>
+       <g style="clip-path:url(#id141)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id142)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID30.png"/>
+         </g>
+         <g style="clip-path:url(#id143)">
+          <path id="_1_191" class="fil2 str0" style="mask:url(#id144)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M16905.82 8733.1c275.1,7.65 552.17,15.31 828.25,22.96 -201.87,346.49 -404.72,692.97 -607.58,1038.95 -287.96,-15.31 -575.92,-31.13 -862.88,-46.95 213.74,-337.81 428.48,-676.14 642.21,-1014.97z"/>
+       <path class="fil33" d="M16243.82 9779.2c286.97,15.81 575.91,31.64 863.87,47.45 -201.87,346.49 -404.72,692.97 -606.59,1038.95 -299.83,-23.98 -599.66,-47.97 -898.5,-71.95 213.74,-337.81 427.48,-676.14 641.22,-1014.46z"/>
+       <g style="clip-path:url(#id146)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id147)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID31.png"/>
+         </g>
+         <g style="clip-path:url(#id148)">
+          <path id="_1_192" class="fil2 str0" style="mask:url(#id149)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M16243.82 9779.2c286.97,15.81 575.91,31.64 863.87,47.45 -201.87,346.49 -404.72,692.97 -606.59,1038.95 -299.83,-23.98 -599.66,-47.97 -898.5,-71.95 213.74,-337.81 427.48,-676.14 641.22,-1014.46z"/>
+       <path class="fil34" d="M18389.15 7684.45c265.2,-0.51 529.41,-1.53 794.61,-2.55 -191.97,355.67 -382.95,710.33 -572.95,1064.98 -276.08,-7.65 -553.15,-14.8 -829.24,-21.94 201.87,-346.49 403.74,-692.97 607.58,-1040.49z"/>
+       <g style="clip-path:url(#id151)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id152)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID32.png"/>
+         </g>
+         <g style="clip-path:url(#id153)">
+          <path id="_1_193" class="fil2 str0" style="mask:url(#id154)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M18389.15 7684.45c265.2,-0.51 529.41,-1.53 794.61,-2.55 -191.97,355.67 -382.95,710.33 -572.95,1064.98 -276.08,-7.65 -553.15,-14.8 -829.24,-21.94 201.87,-346.49 403.74,-692.97 607.58,-1040.49z"/>
+       <path class="fil35" d="M17762.77 8756.57c277.07,7.65 553.15,15.31 830.22,22.97 -190.98,355.16 -381.96,709.81 -571.96,1063.96 -287.96,-15.31 -576.9,-31.13 -864.86,-46.95 201.87,-345.98 404.72,-692.46 606.59,-1039.98z"/>
+       <g style="clip-path:url(#id156)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id157)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID33.png"/>
+         </g>
+         <g style="clip-path:url(#id158)">
+          <path id="_1_194" class="fil2 str0" style="mask:url(#id159)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M17762.77 8756.57c277.07,7.65 553.15,15.31 830.22,22.97 -190.98,355.16 -381.96,709.81 -571.96,1063.96 -287.96,-15.31 -576.9,-31.13 -864.86,-46.95 201.87,-345.98 404.72,-692.46 606.59,-1039.98z"/>
+       <path class="fil36" d="M17137.38 9828.7c288.95,15.31 577.89,31.64 865.85,47.45 -189.99,354.66 -380.97,709.31 -570.97,1063.96 -299.83,-23.99 -599.66,-47.97 -900.48,-71.95 201.87,-345.98 403.73,-692.98 605.6,-1039.47z"/>
+       <g style="clip-path:url(#id161)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id162)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID34.png"/>
+         </g>
+         <g style="clip-path:url(#id163)">
+          <path id="_1_195" class="fil2 str0" style="mask:url(#id164)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M17137.38 9828.7c288.95,15.31 577.89,31.64 865.85,47.45 -189.99,354.66 -380.97,709.31 -570.97,1063.96 -299.83,-23.99 -599.66,-47.97 -900.48,-71.95 201.87,-345.98 403.73,-692.98 605.6,-1039.47z"/>
+       <path class="fil37" d="M19210.47 7682.41c265.2,-1.02 529.4,-2.04 794.6,-2.55 -180.1,363.33 -358.21,726.66 -537.32,1089.47 -276.08,-7.14 -552.17,-14.8 -828.25,-21.94 189.99,-354.65 379.98,-709.81 570.97,-1064.98z"/>
+       <g style="clip-path:url(#id166)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id167)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID35.png"/>
+         </g>
+         <g style="clip-path:url(#id168)">
+          <path id="_1_196" class="fil2 str0" style="mask:url(#id169)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M19210.47 7682.41c265.2,-1.02 529.4,-2.04 794.6,-2.55 -180.1,363.33 -358.21,726.66 -537.32,1089.47 -276.08,-7.14 -552.17,-14.8 -828.25,-21.94 189.99,-354.65 379.98,-709.81 570.97,-1064.98z"/>
+       <path class="fil38" d="M18621.69 8780.05c276.08,7.65 553.15,15.31 829.24,22.45 -178.12,363.84 -357.22,726.65 -536.33,1089.47 -287.95,-15.82 -575.91,-31.13 -863.87,-46.95 189.99,-354.65 380.97,-709.31 570.97,-1064.98z"/>
+       <g style="clip-path:url(#id171)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id172)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID36.png"/>
+         </g>
+         <g style="clip-path:url(#id173)">
+          <path id="_1_197" class="fil2 str0" style="mask:url(#id174)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M18621.69 8780.05c276.08,7.65 553.15,15.31 829.24,22.45 -178.12,363.84 -357.22,726.65 -536.33,1089.47 -287.95,-15.82 -575.91,-31.13 -863.87,-46.95 189.99,-354.65 380.97,-709.31 570.97,-1064.98z"/>
+       <path class="fil39" d="M18032.91 9877.69c288.95,15.81 576.91,31.64 865.85,47.45 -179.1,363.33 -357.22,726.66 -535.34,1088.96 -300.82,-23.98 -600.65,-47.96 -900.48,-71.44 189.99,-354.65 379.98,-709.81 569.97,-1064.98z"/>
+       <g style="clip-path:url(#id176)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id177)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID37.png"/>
+         </g>
+         <g style="clip-path:url(#id178)">
+          <path id="_1_198" class="fil2 str0" style="mask:url(#id179)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M18032.91 9877.69c288.95,15.81 576.91,31.64 865.85,47.45 -179.1,363.33 -357.22,726.66 -535.34,1088.96 -300.82,-23.98 -600.65,-47.96 -900.48,-71.44 189.99,-354.65 379.98,-709.81 569.97,-1064.98z"/>
+      </g>
+     </g>
+     <g>
+      <g>
+       <path class="fil40" d="M24024.84 4287.17c227.7,-15.53 454.63,-31.07 681.56,-46.61 -55.18,164.57 -110.36,329.14 -165.53,493.24 -55.18,164.1 -111.13,328.68 -165.53,493.01 -240.14,13.42 -479.5,26.85 -718.86,40.5 60.62,-163.16 122.79,-326.79 184.18,-489.95 61.39,-163.16 122.79,-326.79 184.18,-490.19z"/>
+       <g style="clip-path:url(#id181)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id182)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID38.png"/>
+         </g>
+         <g style="clip-path:url(#id183)">
+          <path id="_1_199" class="fil2 str0" style="mask:url(#id184)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M24024.84 4287.17c227.7,-15.53 454.63,-31.07 681.56,-46.61 -55.18,164.57 -110.36,329.14 -165.53,493.24 -55.18,164.1 -111.13,328.68 -165.53,493.01 -240.14,13.42 -479.5,26.85 -718.86,40.5 60.62,-163.16 122.79,-326.79 184.18,-489.95 61.39,-163.16 122.79,-326.79 184.18,-490.19z"/>
+       <path class="fil41" d="M24730.49 4238.91c226.93,-15.54 453.85,-31.08 680.78,-46.62 -48.96,165.51 -97.12,331.28 -146.11,496.54 -48.93,165.06 -97.93,330.79 -146.1,496.07 -240.13,13.41 -479.5,27.08 -718.85,40.49 54.39,-164.33 109.6,-328.89 164.75,-493 55.2,-164.32 109.58,-328.68 165.53,-493.48z"/>
+       <g style="clip-path:url(#id186)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id187)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID39.png"/>
+         </g>
+         <g style="clip-path:url(#id188)">
+          <path id="_1_200" class="fil2 str0" style="mask:url(#id189)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M24730.49 4238.91c226.93,-15.54 453.85,-31.08 680.78,-46.62 -48.96,165.51 -97.12,331.28 -146.11,496.54 -48.93,165.06 -97.93,330.79 -146.1,496.07 -240.13,13.41 -479.5,27.08 -718.85,40.49 54.39,-164.33 109.6,-328.89 164.75,-493 55.2,-164.32 109.58,-328.68 165.53,-493.48z"/>
+       <path class="fil42" d="M25435.36 4190.64c226.93,-15.54 453.85,-31.08 681.56,-46.62 -42.75,166.7 -85.08,333.29 -127.46,499.6 -42.32,166.12 -84.7,333.15 -126.67,499.37 -240.13,13.65 -479.5,27.08 -718.85,40.5 48.19,-165.27 96.79,-331.14 145.33,-496.3 48.59,-165.38 97.14,-331.03 146.1,-496.54z"/>
+       <g style="clip-path:url(#id191)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id192)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID40.png"/>
+         </g>
+         <g style="clip-path:url(#id193)">
+          <path id="_1_201" class="fil2 str0" style="mask:url(#id194)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M25435.36 4190.64c226.93,-15.54 453.85,-31.08 681.56,-46.62 -42.75,166.7 -85.08,333.29 -127.46,499.6 -42.32,166.12 -84.7,333.15 -126.67,499.37 -240.13,13.65 -479.5,27.08 -718.85,40.5 48.19,-165.27 96.79,-331.14 145.33,-496.3 48.59,-165.38 97.14,-331.03 146.1,-496.54z"/>
+       <path class="fil43" d="M23644.82 5297.2c240.14,-13.41 480.27,-26.83 720.41,-40.26 -55.18,164.34 -110.4,329.16 -165.53,493.24 -55.22,164.35 -110.36,328.44 -165.53,492.54 -252.57,11.3 -505.14,22.61 -757.7,34.14 61.39,-163.16 122.8,-326.32 184.18,-489.48 61.39,-163.16 122.79,-326.79 184.18,-490.19z"/>
+       <g style="clip-path:url(#id196)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id197)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID41.png"/>
+         </g>
+         <g style="clip-path:url(#id198)">
+          <path id="_1_202" class="fil2 str0" style="mask:url(#id199)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M23644.82 5297.2c240.14,-13.41 480.27,-26.83 720.41,-40.26 -55.18,164.34 -110.4,329.16 -165.53,493.24 -55.22,164.35 -110.36,328.44 -165.53,492.54 -252.57,11.3 -505.14,22.61 -757.7,34.14 61.39,-163.16 122.8,-326.32 184.18,-489.48 61.39,-163.16 122.79,-326.79 184.18,-490.19z"/>
+       <path class="fil44" d="M24390.1 5255.53c239.36,-13.41 479.5,-26.83 719.64,-40.26 -48.19,165.52 -97.57,331.14 -146.11,496.31 -48.6,165.38 -97.15,330.8 -146.1,495.84 -252.58,11.54 -505.15,22.83 -757.72,34.13 55.18,-164.1 109.55,-328.46 164.76,-492.77 55.14,-164.11 110.35,-328.91 165.52,-493.25z"/>
+       <g style="clip-path:url(#id201)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id202)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID42.png"/>
+         </g>
+         <g style="clip-path:url(#id203)">
+          <path id="_1_203" class="fil2 str0" style="mask:url(#id204)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M24390.1 5255.53c239.36,-13.41 479.5,-26.83 719.64,-40.26 -48.19,165.52 -97.57,331.14 -146.11,496.31 -48.6,165.38 -97.15,330.8 -146.1,495.84 -252.58,11.54 -505.15,22.83 -757.72,34.13 55.18,-164.1 109.55,-328.46 164.76,-492.77 55.14,-164.11 110.35,-328.91 165.52,-493.25z"/>
+       <path class="fil45" d="M25134.6 5213.86c240.14,-13.41 480.27,-26.83 720.41,-40.26 -41.97,166.46 -84.32,333.25 -126.67,499.61 -42.35,166.31 -84.7,332.66 -126.67,498.89 -252.57,11.54 -505.15,22.84 -757.72,34.13 48.18,-165.27 96.73,-330.46 145.32,-495.83 48.54,-165.16 97.15,-331.03 145.33,-496.54z"/>
+       <g style="clip-path:url(#id206)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id207)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID43.png"/>
+         </g>
+         <g style="clip-path:url(#id208)">
+          <path id="_1_204" class="fil2 str0" style="mask:url(#id209)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M25134.6 5213.86c240.14,-13.41 480.27,-26.83 720.41,-40.26 -41.97,166.46 -84.32,333.25 -126.67,499.61 -42.35,166.31 -84.7,332.66 -126.67,498.89 -252.57,11.54 -505.15,22.84 -757.72,34.13 48.18,-165.27 96.73,-330.46 145.32,-495.83 48.54,-165.16 97.15,-331.03 145.33,-496.54z"/>
+      </g>
+      <g>
+       <path class="fil46" d="M21806.88 4439.27c227.7,-15.54 454.63,-31.08 681.55,-46.62 -75.38,161.04 -150.76,322.33 -226.14,483.12 -75.38,160.81 -151.55,322.08 -226.93,482.88 -239.36,13.42 -479.5,26.84 -718.85,40.27 81.59,-159.63 163.98,-319.73 245.57,-479.59 81.6,-159.85 163.19,-319.97 244.8,-480.06z"/>
+       <g style="clip-path:url(#id211)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id212)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID44.png"/>
+         </g>
+         <g style="clip-path:url(#id213)">
+          <path id="_1_205" class="fil2 str0" style="mask:url(#id214)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M21806.88 4439.27c227.7,-15.54 454.63,-31.08 681.55,-46.62 -75.38,161.04 -150.76,322.33 -226.14,483.12 -75.38,160.81 -151.55,322.08 -226.93,482.88 -239.36,13.42 -479.5,26.84 -718.85,40.27 81.59,-159.63 163.98,-319.73 245.57,-479.59 81.6,-159.85 163.19,-319.97 244.8,-480.06z"/>
+       <path class="fil47" d="M22512.53 4391c226.15,-15.54 453.07,-31.08 680.77,-46.62 -69.16,162.22 -138.38,324.43 -207.49,486.18 -69.2,161.96 -138.34,324.2 -207.5,486.18 -239.36,13.42 -479.5,26.83 -718.08,40.5 75.38,-161.05 150.73,-322.11 226.15,-483.12 75.33,-160.83 150.76,-322.08 226.15,-483.12z"/>
+       <g style="clip-path:url(#id216)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id217)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID45.png"/>
+         </g>
+         <g style="clip-path:url(#id218)">
+          <path id="_1_206" class="fil2 str0" style="mask:url(#id219)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M22512.53 4391c226.15,-15.54 453.07,-31.08 680.77,-46.62 -69.16,162.22 -138.38,324.43 -207.49,486.18 -69.2,161.96 -138.34,324.2 -207.5,486.18 -239.36,13.42 -479.5,26.83 -718.08,40.5 75.38,-161.05 150.73,-322.11 226.15,-483.12 75.33,-160.83 150.76,-322.08 226.15,-483.12z"/>
+       <path class="fil48" d="M23216.62 4342.73c226.92,-15.54 453.84,-31.08 681.55,-46.85 -62.95,163.4 -125.53,326.7 -188.07,489.72 -62.57,163.06 -125.9,326.31 -188.07,489.23 -239.36,13.42 -479.5,26.84 -718.85,40.5 68.39,-161.98 137.88,-324.05 206.72,-486.18 68.71,-161.84 137.55,-324.19 206.72,-486.42z"/>
+       <g style="clip-path:url(#id221)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id222)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID46.png"/>
+         </g>
+         <g style="clip-path:url(#id223)">
+          <path id="_1_207" class="fil2 str0" style="mask:url(#id224)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M23216.62 4342.73c226.92,-15.54 453.84,-31.08 681.55,-46.85 -62.95,163.4 -125.53,326.7 -188.07,489.72 -62.57,163.06 -125.9,326.31 -188.07,489.23 -239.36,13.42 -479.5,26.84 -718.85,40.5 68.39,-161.98 137.88,-324.05 206.72,-486.18 68.71,-161.84 137.55,-324.19 206.72,-486.42z"/>
+       <path class="fil49" d="M21301.74 5428.34c240.13,-13.42 480.27,-26.84 719.63,-40.26 -75.38,161.04 -151.07,322.17 -226.92,483.12 -75.69,160.66 -150.77,321.85 -226.15,482.41 -252.57,11.3 -505.15,22.61 -757.72,34.14 82.37,-159.86 164.03,-319.71 245.57,-479.36 81.64,-159.83 163.2,-319.96 245.58,-480.06z"/>
+       <g style="clip-path:url(#id226)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id227)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID47.png"/>
+         </g>
+         <g style="clip-path:url(#id228)">
+          <path id="_1_208" class="fil2 str0" style="mask:url(#id229)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M21301.74 5428.34c240.13,-13.42 480.27,-26.84 719.63,-40.26 -75.38,161.04 -151.07,322.17 -226.92,483.12 -75.69,160.66 -150.77,321.85 -226.15,482.41 -252.57,11.3 -505.15,22.61 -757.72,34.14 82.37,-159.86 164.03,-319.71 245.57,-479.36 81.64,-159.83 163.2,-319.96 245.58,-480.06z"/>
+       <path class="fil50" d="M22046.24 5386.67c239.36,-13.42 479.5,-26.6 719.63,-40.26 -69.16,162.21 -138.38,324.42 -207.49,486.18 -69.21,161.96 -138.34,323.96 -207.5,485.71 -251.79,11.54 -504.36,22.83 -756.16,34.13 75.39,-160.81 149.99,-321.84 225.37,-482.65 75.38,-160.81 150.77,-322.07 226.15,-483.12z"/>
+       <g style="clip-path:url(#id231)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id232)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID48.png"/>
+         </g>
+         <g style="clip-path:url(#id233)">
+          <path id="_1_209" class="fil2 str0" style="mask:url(#id234)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M22046.24 5386.67c239.36,-13.42 479.5,-26.6 719.63,-40.26 -69.16,162.21 -138.38,324.42 -207.49,486.18 -69.21,161.96 -138.34,323.96 -207.5,485.71 -251.79,11.54 -504.36,22.83 -756.16,34.13 75.39,-160.81 149.99,-321.84 225.37,-482.65 75.38,-160.81 150.77,-322.07 226.15,-483.12z"/>
+       <path class="fil51" d="M22790.74 5345c240.14,-13.42 479.51,-26.6 719.64,-40.26 -62.17,163.16 -125.47,326.42 -188.08,489.48 -62.5,162.79 -125.12,326.08 -187.29,489.01 -252.57,11.3 -505.14,22.61 -757.72,33.9 69.17,-161.74 137.94,-323.8 206.72,-485.71 68.76,-161.82 137.55,-324.19 206.72,-486.42z"/>
+       <g style="clip-path:url(#id236)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id237)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID49.png"/>
+         </g>
+         <g style="clip-path:url(#id238)">
+          <path id="_1_210" class="fil2 str0" style="mask:url(#id239)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M22790.74 5345c240.14,-13.42 479.51,-26.6 719.64,-40.26 -62.17,163.16 -125.47,326.42 -188.08,489.48 -62.5,162.79 -125.12,326.08 -187.29,489.01 -252.57,11.3 -505.14,22.61 -757.72,33.9 69.17,-161.74 137.94,-323.8 206.72,-485.71 68.76,-161.82 137.55,-324.19 206.72,-486.42z"/>
+      </g>
+      <g>
+       <path class="fil52" d="M19589.69 4591.36c226.15,-15.54 453.08,-31.08 680.78,-46.85 -96.37,157.75 -191.96,315.49 -287.54,472.99 -95.59,157.5 -191.95,315.26 -287.54,472.76 -240.14,13.42 -479.5,27.08 -718.08,40.5 101.81,-156.33 204.45,-313.1 306.19,-469.47 101.85,-156.52 204.39,-313.13 306.19,-469.93z"/>
+       <g style="clip-path:url(#id241)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id242)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID50.png"/>
+         </g>
+         <g style="clip-path:url(#id243)">
+          <path id="_1_211" class="fil2 str0" style="mask:url(#id244)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M19589.69 4591.36c226.15,-15.54 453.08,-31.08 680.78,-46.85 -96.37,157.75 -191.96,315.49 -287.54,472.99 -95.59,157.5 -191.95,315.26 -287.54,472.76 -240.14,13.42 -479.5,27.08 -718.08,40.5 101.81,-156.33 204.45,-313.1 306.19,-469.47 101.85,-156.52 204.39,-313.13 306.19,-469.93z"/>
+       <path class="fil53" d="M20293.78 4543.09c226.93,-15.77 453.85,-31.31 681.56,-46.85 -89.38,158.92 -179.77,317.47 -268.9,476.3 -88.83,158.3 -178.74,317.37 -268.11,475.83 -239.36,13.65 -478.72,27.08 -718.85,40.49 95.58,-157.27 192.19,-315.11 287.54,-472.76 95.04,-157.12 191.18,-315.25 286.76,-472.99z"/>
+       <g style="clip-path:url(#id246)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id247)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID51.png"/>
+         </g>
+         <g style="clip-path:url(#id248)">
+          <path id="_1_212" class="fil2 str0" style="mask:url(#id249)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M20293.78 4543.09c226.93,-15.77 453.85,-31.31 681.56,-46.85 -89.38,158.92 -179.77,317.47 -268.9,476.3 -88.83,158.3 -178.74,317.37 -268.11,475.83 -239.36,13.65 -478.72,27.08 -718.85,40.49 95.58,-157.27 192.19,-315.11 287.54,-472.76 95.04,-157.12 191.18,-315.25 286.76,-472.99z"/>
+       <path class="fil54" d="M20998.65 4494.59c226.93,-15.54 453.85,-31.08 681.56,-46.62 -83.16,159.86 -166.66,319.79 -249.46,479.36 -82.73,159.45 -165.53,319.73 -248.69,479.36 -239.36,13.41 -478.72,26.83 -718.85,40.26 89.38,-158.45 179.05,-317.44 268.12,-476.05 88.88,-158.28 177.96,-317.38 267.33,-476.3z"/>
+       <g style="clip-path:url(#id251)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id252)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID52.png"/>
+         </g>
+         <g style="clip-path:url(#id253)">
+          <path id="_1_213" class="fil2 str0" style="mask:url(#id254)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M20998.65 4494.59c226.93,-15.54 453.85,-31.08 681.56,-46.62 -83.16,159.86 -166.66,319.79 -249.46,479.36 -82.73,159.45 -165.53,319.73 -248.69,479.36 -239.36,13.41 -478.72,26.83 -718.85,40.26 89.38,-158.45 179.05,-317.44 268.12,-476.05 88.88,-158.28 177.96,-317.38 267.33,-476.3z"/>
+       <path class="fil55" d="M18958.66 5559.48c238.58,-13.18 478.72,-26.83 718.86,-40.26 -96.37,157.75 -192.19,315.35 -288.32,472.99 -95.82,157.13 -191.18,315.02 -287.55,472.29 -252.57,11.3 -505.14,22.84 -756.15,33.9 102.58,-156.33 204.12,-313.07 306.19,-469.23 102.3,-156.51 204.39,-313.13 306.97,-469.7z"/>
+       <g style="clip-path:url(#id256)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id257)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID53.png"/>
+         </g>
+         <g style="clip-path:url(#id258)">
+          <path id="_1_214" class="fil2 str0" style="mask:url(#id259)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M18958.66 5559.48c238.58,-13.18 478.72,-26.83 718.86,-40.26 -96.37,157.75 -192.19,315.35 -288.32,472.99 -95.82,157.13 -191.18,315.02 -287.55,472.29 -252.57,11.3 -505.14,22.84 -756.15,33.9 102.58,-156.33 204.12,-313.07 306.19,-469.23 102.3,-156.51 204.39,-313.13 306.97,-469.7z"/>
+       <path class="fil56" d="M19702.38 5517.81c240.14,-13.42 480.27,-26.83 719.64,-40.26 -89.37,158.69 -178.75,317.62 -268.12,476.05 -89.37,158.45 -178.74,317.13 -268.12,475.59 -252.57,11.54 -505.14,22.83 -757.7,34.13 96.36,-157.5 190.85,-315.22 286.77,-472.52 96.03,-157.48 191.17,-315.26 287.53,-473z"/>
+       <g style="clip-path:url(#id261)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id262)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID54.png"/>
+         </g>
+         <g style="clip-path:url(#id263)">
+          <path id="_1_215" class="fil2 str0" style="mask:url(#id264)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M19702.38 5517.81c240.14,-13.42 480.27,-26.83 719.64,-40.26 -89.37,158.69 -178.75,317.62 -268.12,476.05 -89.37,158.45 -178.74,317.13 -268.12,475.59 -252.57,11.54 -505.14,22.83 -757.7,34.13 96.36,-157.5 190.85,-315.22 286.77,-472.52 96.03,-157.48 191.17,-315.26 287.53,-473z"/>
+       <path class="fil57" d="M20446.89 5476.14c240.13,-13.43 480.27,-26.85 720.41,-40.26 -83.15,159.86 -166.31,319.74 -249.46,479.35 -83.15,159.63 -165.53,319.26 -248.68,478.89 -252.58,11.3 -505.15,22.61 -757.72,33.9 90.14,-158.45 178.21,-317.44 267.33,-475.58 89.61,-159 178.74,-317.61 268.12,-476.3z"/>
+       <g style="clip-path:url(#id266)">
+        <g>
+         <g>
+         </g>
+         <g style="clip-path:url(#id267)">
+          <image x="19992.29" y="3243.97" width="7112.66" height="6409.12" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID55.png"/>
+         </g>
+         <g style="clip-path:url(#id268)">
+          <path id="_1_216" class="fil2 str0" style="mask:url(#id269)" d="M24692.55 3243.97c1859.16,0 2854.15,1434.73 2222.38,3204.56 -631.77,1769.83 -2651.07,3204.56 -4510.23,3204.56 -1859.16,0 -2854.16,-1434.73 -2222.38,-3204.56 631.77,-1769.83 2651.07,-3204.56 4510.23,-3204.56z"/>
+         </g>
+        </g>
+       </g>
+       <path class="fil2" d="M20446.89 5476.14c240.13,-13.43 480.27,-26.85 720.41,-40.26 -83.15,159.86 -166.31,319.74 -249.46,479.35 -83.15,159.63 -165.53,319.26 -248.68,478.89 -252.58,11.3 -505.15,22.61 -757.72,33.9 90.14,-158.45 178.21,-317.44 267.33,-475.58 89.61,-159 178.74,-317.61 268.12,-476.3z"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <polygon class="fil58" points="1105.71,4282.89 4675.18,4282.89 3857.37,5117.82 1902.7,5117.82 1677.91,6425.88 4055.29,6425.88 3912.23,7260.81 1534.85,7260.81 1207.88,9153.31 267.83,9153.31 "/>
+    <path class="fil58" d="M5485.8 9208.97c-399.64,0 -720.93,-103.21 -963.9,-309.62 -242.96,-206.41 -364.44,-478.93 -364.44,-817.54 0,-83.49 6.81,-166.99 20.43,-250.48l143.05 -814.05c77.2,-436.02 256.58,-776.95 538.14,-1022.79 281.56,-245.84 635.79,-368.76 1062.67,-368.76l606.27 0c413.26,0 740.23,100.88 980.93,302.66 240.69,201.77 361.03,474.28 361.03,817.53 0,51.02 -9.08,141.48 -27.25,271.35l-143.05 814.05c-77.2,436.02 -254.31,774.63 -531.33,1015.83 -277.02,241.2 -635.78,361.8 -1076.29,361.8l-606.26 0zm640.33 -814.05c172.57,0 317.89,-56.82 435.97,-170.46 118.08,-113.64 193.01,-270.19 224.8,-469.65l115.8 -674.9c9.08,-74.21 13.62,-125.24 13.62,-153.07 0,-148.43 -39.74,-266.71 -119.21,-354.84 -79.48,-88.13 -189.6,-132.2 -330.38,-132.2l-579.02 0c-172.57,0 -316.76,56.82 -432.56,170.46 -115.8,113.64 -189.6,270.19 -221.39,469.65l-115.8 674.9c-9.08,74.21 -13.62,127.56 -13.62,160.03 0,148.43 39.74,265.55 119.21,351.37 79.47,85.81 187.33,128.72 323.57,128.72l579.02 0z"/>
+    <path class="fil58" d="M8728.3 5681.4l851.5 0 -68.12 445.29c118.08,-139.15 262.26,-250.48 432.56,-333.97 170.3,-83.49 341.73,-125.24 514.3,-125.24l470.02 0 -143.05 821.01 -463.22 0c-240.69,0 -448.46,74.21 -623.3,222.65 -174.84,148.43 -282.7,338.61 -323.57,570.53l-320.16 1871.63 -926.43 0 599.45 -3471.91z"/>
+    <path class="fil58" d="M12222.85 9153.31c-336.06,0 -585.83,-66.1 -749.32,-198.29 -163.49,-132.2 -245.23,-337.45 -245.23,-615.76 0,-88.13 11.35,-197.14 34.06,-327.01l265.67 -1523.74 -599.46 0 136.24 -807.1 626.7 0 183.92 -1050.62 899.18 0 -183.92 1050.62 878.74 0 -136.24 807.1 -878.75 0 -258.85 1481.99c-9.09,64.94 -13.63,109 -13.63,132.2 0,162.35 84.02,243.52 252.05,243.52l579.02 0 -143.05 807.1 -647.14 0z"/>
+   </g>
+   <path class="fil59" d="M350.15 10484.12l506.44 0 -37.57 189.35 -506.44 0 37.57 -189.35zm-69.13 432.8l574.06 0 -40.57 195.36 -814.51 0 210.39 -1051.95 794.97 0 -40.57 195.36 -551.52 0 -132.25 661.23zm868.08 195.36l210.39 -1051.95 201.37 0 452.34 761.91 -79.65 -4.51 150.28 -757.4 240.45 0 -210.39 1051.95 -199.87 0 -453.84 -761.91 81.15 4.51 -151.78 757.4 -240.45 0zm1705.13 -628.16l506.44 0 -37.57 189.35 -506.44 0 37.57 -189.35zm-69.13 432.8l574.06 0 -40.57 195.36 -814.51 0 210.39 -1051.95 794.97 0 -40.57 195.36 -551.52 0 -132.25 661.23zm868.08 195.36l210.39 -1051.95 428.29 0c131.24,0 232.68,28.55 304.32,85.66 71.63,57.11 107.45,137.25 107.45,240.45 0,88.16 -20.79,164.55 -62.37,229.17 -41.58,64.62 -100.69,114.46 -177.33,149.53 -76.64,35.06 -167.06,52.6 -271.25,52.6l-342.63 0 127.74 -106.7 -79.65 401.24 -244.95 0zm676.25 0l-214.9 -381.71 255.47 0 216.4 381.71 -256.98 0zm-357.67 -372.69l-84.15 -115.72 314.08 0c81.15,0 144.02,-18.28 188.6,-54.85 44.58,-36.57 66.87,-89.92 66.87,-160.05 0,-51.09 -17.28,-88.91 -51.84,-113.46 -34.57,-24.55 -82.9,-36.82 -145.02,-36.82l-296.05 0 127.74 -118.72 -120.22 599.61zm1479.72 390.72c-106.2,0 -198.12,-19.29 -275.76,-57.86 -77.64,-38.57 -137.76,-92.17 -180.33,-160.8 -42.58,-68.62 -63.87,-148.02 -63.87,-238.19 0,-89.17 15.78,-172.32 47.34,-249.46 31.56,-77.14 76.39,-144.02 134.5,-200.62 58.11,-56.6 127.74,-100.93 208.89,-133 81.15,-32.06 171.32,-48.09 270.5,-48.09 100.18,0 187.1,15.78 260.73,47.34 73.64,31.56 133,76.89 178.08,136l-174.33 141.26c-35.06,-42.08 -74.89,-72.13 -119.47,-90.17 -44.58,-18.03 -96.43,-27.05 -155.54,-27.05 -62.12,0 -117.97,10.27 -167.56,30.81 -49.59,20.54 -91.92,49.34 -126.98,86.41 -35.06,37.07 -62.11,80.4 -81.15,129.99 -19.04,49.59 -28.55,103.44 -28.55,161.55 0,53.1 11.52,99.43 34.56,139.01 23.04,39.57 57.36,70.38 102.94,92.42 45.58,22.04 101.44,33.06 167.56,33.06 50.1,0 98.18,-8.52 144.27,-25.55 46.09,-17.03 90.67,-43.58 133.75,-79.65l93.17 184.85c-53.1,41.07 -114.46,72.63 -184.09,94.67 -69.63,22.04 -142.51,33.06 -218.65,33.06zm189.35 -165.31l78.15 -395.23 222.41 0 -87.16 432.81 -213.39 -37.57zm557 147.27l210.39 -1051.95 244.95 0 -210.39 1051.95 -244.95 0zm495.39 0l679.26 -1051.95 241.95 0 258.48 1051.95 -243.45 0 -204.38 -931.73 96.18 0 -568.05 931.73 -259.98 0zm281.02 -225.42l99.18 -184.84 542.51 0 28.55 184.84 -670.24 0zm1941.07 243.45c-57.11,0 -112.46,-5.26 -166.06,-15.78 -53.6,-10.52 -102.19,-24.8 -145.77,-42.83 -43.58,-18.03 -80.4,-37.57 -110.45,-58.61l99.18 -187.85c33.06,23.04 68.38,42.83 105.95,59.36 37.57,16.53 76.89,29.05 117.97,37.57 41.08,8.52 82.15,12.78 123.23,12.78 45.08,0 83.9,-5.01 116.46,-15.03 32.56,-10.02 57.61,-24.05 75.14,-42.08 17.53,-18.03 26.3,-40.07 26.3,-66.12 0,-24.05 -9.52,-43.58 -28.55,-58.61 -19.04,-15.03 -43.83,-27.8 -74.39,-38.32 -30.55,-10.52 -64.37,-20.79 -101.44,-30.81 -37.07,-10.02 -74.39,-21.79 -111.96,-35.32 -37.57,-13.52 -71.63,-30.55 -102.19,-51.09 -30.56,-20.54 -55.35,-46.83 -74.39,-78.9 -19.04,-32.06 -28.55,-72.13 -28.55,-120.22 0,-72.13 19.79,-134.75 59.36,-187.85 39.57,-53.1 95.43,-94.43 167.56,-123.98 72.13,-29.55 156.79,-44.33 253.97,-44.33 71.13,0 138.26,7.76 201.37,23.29 63.12,15.53 117.22,37.82 162.3,66.87l-91.67 186.35c-40.07,-27.05 -84.66,-47.34 -133.75,-60.86 -49.09,-13.53 -99.68,-20.29 -151.78,-20.29 -47.09,0 -87.41,5.51 -120.98,16.53 -33.56,11.02 -59.11,26.3 -76.64,45.84 -17.53,19.53 -26.3,41.83 -26.3,66.87 0,25.05 9.27,45.33 27.8,60.86 18.53,15.53 43.33,28.55 74.39,39.07 31.06,10.52 65.12,20.79 102.19,30.81 37.07,10.02 74.13,21.54 111.2,34.57 37.07,13.02 71.13,29.56 102.19,49.59 31.06,20.04 56.1,45.33 75.14,75.89 19.04,30.56 28.55,68.88 28.55,114.96 0,72.13 -20.04,135 -60.11,188.6 -40.07,53.6 -96.43,95.18 -169.06,124.73 -72.64,29.56 -158.04,44.33 -256.22,44.33zm1278.34 0c-106.2,0 -197.61,-19.29 -274.26,-57.86 -76.64,-38.57 -135.5,-92.17 -176.58,-160.8 -41.07,-68.62 -61.61,-148.02 -61.61,-238.19 0,-90.17 15.53,-173.57 46.59,-250.21 31.06,-76.64 75.39,-143.27 133,-199.87 57.61,-56.6 126.23,-100.93 205.88,-133 79.65,-32.06 168.06,-48.09 265.24,-48.09 106.2,0 197.62,19.29 274.26,57.86 76.64,38.57 135.5,92.17 176.58,160.8 41.08,68.62 61.61,148.02 61.61,238.19 0,90.17 -15.53,173.57 -46.59,250.21 -31.06,76.64 -75.39,143.27 -133,199.87 -57.61,56.6 -126.23,100.93 -205.88,133 -79.65,32.06 -168.06,48.09 -265.24,48.09zm21.04 -207.39c59.11,0 112.46,-10.77 160.05,-32.31 47.59,-21.54 87.91,-51.34 120.97,-89.41 33.06,-38.07 58.36,-81.9 75.89,-131.5 17.53,-49.59 26.3,-101.94 26.3,-157.04 0,-52.1 -11.02,-97.93 -33.06,-137.51 -22.04,-39.57 -54.35,-70.38 -96.93,-92.42 -42.58,-22.04 -94.93,-33.06 -157.04,-33.06 -59.11,0 -112.21,10.77 -159.29,32.31 -47.09,21.54 -87.41,51.35 -120.98,89.41 -33.56,38.07 -59.11,81.9 -76.64,131.5 -17.53,49.59 -26.3,101.94 -26.3,157.04 0,52.1 11.27,97.93 33.81,137.51 22.54,39.57 55.1,70.38 97.68,92.42 42.58,22.04 94.43,33.06 155.54,33.06zm842.53 189.35l210.39 -1051.95 244.95 0 -171.32 853.58 527.48 0 -40.57 198.37 -770.93 0zm916.17 0l679.26 -1051.95 241.95 0 258.48 1051.95 -243.45 0 -204.38 -931.73 96.18 0 -568.05 931.73 -259.98 0zm281.02 -225.42l99.18 -184.84 542.51 0 28.55 184.84 -670.24 0zm1149.1 225.42l210.39 -1051.95 428.29 0c131.24,0 232.68,28.55 304.32,85.66 71.63,57.11 107.45,137.25 107.45,240.45 0,88.16 -20.79,164.55 -62.37,229.17 -41.58,64.62 -100.69,114.46 -177.33,149.53 -76.64,35.06 -167.06,52.6 -271.25,52.6l-342.63 0 127.74 -106.7 -79.65 401.24 -244.95 0zm676.25 0l-214.9 -381.71 255.47 0 216.4 381.71 -256.98 0zm-357.67 -372.69l-84.15 -115.72 314.08 0c81.15,0 144.02,-18.28 188.6,-54.85 44.58,-36.57 66.87,-89.92 66.87,-160.05 0,-51.09 -17.28,-88.91 -51.84,-113.46 -34.57,-24.55 -82.9,-36.82 -145.02,-36.82l-296.05 0 127.74 -118.72 -120.22 599.61z"/>
+   <circle class="fil60" cx="19372.2" cy="3647.9" r="3647.91"/>
+   <g>
+    <g>
+     <path class="fil61" d="M14773.48 7228.5l1603.08 0 -170.65 1536.8c-5.64,50.88 31.36,92.5 82.23,92.5l1146.11 0c152.63,0 291.38,-124.88 308.32,-277.51l150.11 -1351.79 1523.22 0c152.63,0 294.5,-124.88 315.27,-277.51l170.21 -1250.96c6.92,-50.88 -29.03,-92.49 -79.9,-92.49l-1748.8 0 149.55 -1346.77c5.65,-50.88 -31.36,-92.5 -82.23,-92.5l-1146.11 0c-152.63,0 -291.37,124.88 -308.32,277.51l-129 1161.77 -1377.51 0c-152.62,0 -294.49,124.88 -315.26,277.51l-170.22 1250.95c-6.93,50.88 29.03,92.5 79.91,92.5z"/>
+     <g style="clip-path:url(#id271)">
+      <g>
+       <image x="14712.7" y="4182.02" width="5169.53" height="4662.07" xlink:href="LOGO BRANCA E LARANJA _Images\LOGO BRANCA E LARANJA _ImgID56.png"/>
+      </g>
+     </g>
+     <path class="fil2" d="M14773.48 7228.5l1603.08 0 -170.65 1536.8c-5.64,50.88 31.36,92.5 82.23,92.5l1146.11 0c152.63,0 291.38,-124.88 308.32,-277.51l150.11 -1351.79 1523.22 0c152.63,0 294.5,-124.88 315.27,-277.51l170.21 -1250.96c6.92,-50.88 -29.03,-92.49 -79.9,-92.49l-1748.8 0 149.55 -1346.77c5.65,-50.88 -31.36,-92.5 -82.23,-92.5l-1146.11 0c-152.63,0 -291.37,124.88 -308.32,277.51l-129 1161.77 -1377.51 0c-152.62,0 -294.49,124.88 -315.26,277.51l-170.22 1250.95c-6.93,50.88 29.03,92.5 79.91,92.5z"/>
+     <path class="fil62" d="M14840.79 7088.97l1691.65 0 -180.92 1629.3 1082.74 0c82.29,0 160.63,-72.17 169.65,-153.39l163.89 -1475.91 1648.11 0c83.7,0 165.78,-74.18 177.02,-156.8l161.25 -1185.11 -1837.37 0 159.83 -1439.27 -1082.74 0c-82.29,0 -160.63,72.17 -169.65,153.39l-142.79 1285.89 -1502.4 0c-83.69,0 -165.77,74.18 -177.01,156.8l-161.25 1185.11z"/>
+    </g>
+    <path class="fil63" d="M4800.94 4282.89c493.72,-127.51 2020.02,-1020.58 6590.15,-898.1 2607.03,69.87 4158.89,948.96 5012.79,1690.08l72.43 -652.33c28.75,-258.87 257.37,-464.81 517.58,-464.81l1141.04 0c-1257.74,-656.36 -3768.05,-1611.07 -6553.83,-1440.22 -4059.31,248.96 -6003.38,1383.53 -6780.15,1765.39z"/>
+    <g style="clip-path:url(#id272)">
+     <g>
+      <path id="_1_217" class="fil64" d="M5484.01 3935.56c493.72,-127.51 2020.02,-1020.58 6590.15,-898.11 4570.12,122.47 5898.94,2731.98 5906.4,2725.01l1683.73 -1575c133.89,-125.24 -3340.8,-2266.25 -7400.12,-2017.29 -4059.31,248.96 -6003.38,1383.53 -6780.15,1765.39z"/>
+     </g>
+    </g>
+    <path class="fil2" d="M4800.94 4282.89c493.72,-127.51 2020.02,-1020.58 6590.15,-898.1 2607.03,69.87 4158.89,948.96 5012.79,1690.08l72.43 -652.33c28.75,-258.87 257.37,-464.81 517.58,-464.81l1141.04 0c-1257.74,-656.36 -3768.05,-1611.07 -6553.83,-1440.22 -4059.31,248.96 -6003.38,1383.53 -6780.15,1765.39z"/>
+    <g>
+     <path class="fil65" d="M23565.13 4011.38l-3111.51 -305.63 2277.35 -2455.02 -2828.74 1966.22 0 -3191.16 -804.1 3020.61 -2372.71 -2714.16 1584.73 2714.16c0,0 -3858.63,-2202.77 -9057.7,-408 2477.95,-440.01 6593.11,-1055.25 10827.71,2127.35 284.57,-291.85 284.57,-366.41 284.57,-366.41l3200.38 -387.96z"/>
+     <path class="fil66" d="M21675.59 4032.85l-1655.62 -162.63 1264.31 -1362.93 -1588.11 1103.87 0 -2010.14 -498.44 1872.4 -1203.25 -1376.42 881.42 1509.61 -667.89 -381.24c-207.17,-118.25 -452.42,-222.9 -672.73,-311.79 -597.24,-240.96 -1226.12,-422.16 -1857.08,-549.11 -431.44,-86.82 -864.72,-148.29 -1298.41,-185.25 2087.96,271.98 3971.68,1065.16 5675.82,2311.77 41.5,-46.67 81.41,-95.23 103.08,-131.6l0 -142.65 1516.91 -183.88z"/>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

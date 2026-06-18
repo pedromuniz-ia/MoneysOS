@@ -48,3 +48,4 @@ saidas/originais-chatgpt/
 *.wav
 *.m4a
 *.crdownload
+__pycache__/
